@@ -72,4 +72,5 @@ window.RDB_LABELS_EN = {
   "Потребительский сектор": "Consumer discretionary", "Южная Америка": "South America", "неперсональные учётные записи": "non-human identities",
   "агентные навыки": "agent skills",
   "пентест": "penetration testing", "бенчмарки": "benchmarks", "ловушки": "deception"
+  ,"программы-вымогатели": "ransomware", "управление патчами": "patch management", "поиск уязвимостей": "vulnerability discovery", "бенчмарк": "benchmark"
 };

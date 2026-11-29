@@ -1,9 +1,9 @@
 // Реестр отчётов. Каждая строка = файл data/reports/<id>.js.
 // Сборщик добавляет новые строки сразу под якорем и обновляет "updated" и "build".
 window.RDB_MANIFEST = {
-  "updated": "2026-11-28T08:57:20+03:00",
-  "build": "2026-11-28.2",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
-  "last_run_note": "+1: RED Security о комплексных ИИ-сервисах на теневых форумах. Опрос Kaspersky о теневом ИИ от 27 ноября проверен и уже есть в каталоге; дубликат не создан.",
+  "updated": "2026-11-29T09:30:00+03:00",
+  "build": "2026-11-29.1",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
+  "last_run_note": "+3: Semperis 2026 Ransomware Risk Report (угрозы семьям сотрудников, атаки на системы идентификации); препринты arXiv Aftershock (LLM-агент превращает патчи ядра Linux в эксплойты для Android) и DeepBinary (ИИ-агенты нашли 146 неизвестных дефектов ядра Windows).",
   "reports": [
         {"id": "2026-11-wavestone-cert-report", "url": "https://www.wavestone.com/en/insight/2026-wavestone-cert-report/", "title": "CERT-W Report 2026: Incident response in an AI-accelerated threat landscape", "added": "2026-11-25"},
     {"id": "2026-11-gao-ai-cybersecurity", "url": "https://www.gao.gov/products/gao-27-108458", "title": "AI and Cybersecurity: Technologies Can Magnify Cyberattacks and Enhance Cyber Defense", "added": "2026-11-25"},
@@ -15,6 +15,9 @@ window.RDB_MANIFEST = {
     {"id": "2026-11-infratrust-pulse-november", "url": "https://pulse.infra-trust.org/november-2026/", "title": "InfraTrust Pulse November 2026: What to Patch First", "added": "2026-11-26"},
     {"id": "2026-11-redsecurity-ai-crime-services", "url": "https://redsecurity.ru/news/kazhdoe-trete-obyavlenie-ob-ii-na-tenevykh-forumakh-predlagaet-gotovyy-servis-dlya-kiberprestupnikov", "title": "RED Security: Каждое третье объявление об ИИ на теневых форумах предлагает готовый сервис для киберпреступников", "added": "2026-11-28"},
     // NEW-REPORT-ANCHOR (не удалять: сборщик вставляет новые записи под этой строкой)
+    { "id": "2026-10-semperis-ransomware-risk-report-2026", "url": "https://www.semperis.com/ransomware-risk-report/", "title": "2026 Ransomware Risk Report", "added": "2026-11-29" },
+    { "id": "2026-11-arxiv-aftershock-android-nday-exploits", "url": "https://arxiv.org/abs/2611.31547", "title": "Aftershock: Yesterday's Linux Kernel Bugs, Tomorrow's Android Exploits", "added": "2026-11-29" },
+    { "id": "2026-11-arxiv-deepbinary-windows-kernel-vuln-discovery", "url": "https://arxiv.org/abs/2611.33486", "title": "Benchmarking Open-Ended Vulnerability Discovery in Windows Kernel Binaries", "added": "2026-11-29" },
     { "id": "2026-11-kaspersky-shadow-ai-russia", "url": "https://www.kaspersky.ru/about/press-releases/skrytaya-ugroza-97-rossijskih-kompanij-stalkivalis-s-problemami-iz-za-nekontroliruemogo-ispolzovaniya-ii-sotrudnikami", "title": "Скрытая угроза: 97% российских компаний сталкивались с проблемами из-за неконтролируемого использования ИИ сотрудниками", "added": "2026-11-28" },
     { "id": "2026-11-sailpoint-2027-identity-predictions", "url": "https://www.helpnetsecurity.com/2026/11/27/sailpoint-2027-ai-identity-security-predictions-report/", "title": "2027 Identity Security Predictions", "added": "2026-11-28" },
     { "id": "2026-11-crest-ai-threat-led-pentesting", "url": "https://www.helpnetsecurity.com/2026/11/27/crest-ai-threat-led-penetration-testing/", "title": "AI and the Future of Threat-Led Penetration Testing: Capability, Control and Credible Assurance", "added": "2026-11-28" },
