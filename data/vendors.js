@@ -95,5 +95,6 @@ window.RDB_VENDORS = {
   "crest":       { "name": "CREST",                "domain": "crest-approved.org",     "color": "#00205B", "group": "intl" },
   "datadog":     { "name": "Datadog Security Labs", "domain": "datadoghq.com",         "color": "#632CA6" },
   "redsecurity": {"name":"RED Security","domain":"redsecurity.ru","color":"#E82235"},
+  "semperis":    { "name": "Semperis",             "domain": "semperis.com",           "color": "#E8433A" },
   // NEW-VENDOR-ANCHOR (не удалять: сборщик вставляет новых вендоров над этой строкой)
 };
