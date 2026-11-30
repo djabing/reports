@@ -20,7 +20,7 @@ window.RDB_LABELS_EN = {
   "Правоохранительные органы": "Law enforcement", "Промышленность": "Manufacturing & industry", "Промышленность / OT": "Industry / OT",
   "Ритейл": "Retail", "Россия": "Russia", "СМИ": "Media", "СНГ": "CIS", "США": "USA", "Северная Америка": "North America",
   "Северная Европа": "Northern Europe", "Сельское хозяйство": "Agriculture", "Строительство": "Construction", "Таджикистан": "Tajikistan",
-  "Телеком": "Telecom", "Транспорт": "Transport", "Туризм": "Travel", "Туркменистан": "Turkmenistan", "Узбекистан": "Uzbekistan",
+  "Телеком": "Telecom", "Транспорт": "Transport", "Туризм": "Travel", "Туркменистан": "Turkmenistan", "Узбекистан": "Uzbekistan", "Украина": "Ukraine", "Юридические услуги": "Legal services",
   "Финансы": "Finance", "Финтех": "Fintech", "Франция": "France", "Хостинг": "Hosting", "Центральная Азия": "Central Asia",
   "Частные пользователи": "Consumers", "Энергетика": "Energy", "Эфиопия": "Ethiopia", "Юго-Восточная Азия": "Southeast Asia",
   "Южная Азия": "South Asia", "промпт-инъекции": "prompt injection", "мультиагентные системы": "multi-agent systems", "Германия": "Germany", "внутренние угрозы": "insider threats", "теневой ИИ": "shadow AI", "Южная Корея": "South Korea",
