@@ -2,7 +2,7 @@
 // "group": "intl" — раздел «Международная аналитика» (консалтинг, аналитические агентства, межд. организации);
 // "name_en" — название для английского интерфейса (если основное на русском);
 // "group": "kasp" — отдельный раздел «Kaspersky»;
-// "group": "comp" — скрытый раздел «Конкуренты» (PT и аффилированные, F6). Без group — основной раздел «Вендоры ИБ».
+// Без group — основной раздел «Вендоры ИБ».
 // Сборщик добавляет сюда новых вендоров (строкой перед якорем). Если вендора нет —
 // интерфейс возьмёт имя и домен из самого отчёта.
 window.RDB_VENDORS = {
@@ -12,9 +12,9 @@ window.RDB_VENDORS = {
   "kaspersky-gert": { "name": "Kaspersky GERT",      "domain": "kaspersky.com",          "color": "#00A88E", "group": "kasp" },
   "kaspersky-dfi": { "name": "Kaspersky DFI", "domain": "kaspersky.com", "color": "#00A88E", "group": "kasp" },
   "kaspersky-securelist": { "name": "Kaspersky Securelist", "domain": "securelist.com", "color": "#00A88E", "group": "kasp" },
-  "pt":          { "name": "Positive Technologies","domain": "ptsecurity.com",         "color": "#D7262B", "group": "comp" },
+  "pt":          { "name": "Positive Technologies","domain": "ptsecurity.com",         "color": "#D7262B" },
   "bizone":      { "name": "BI.ZONE",              "domain": "bi.zone",                "color": "#1E5BFF" },
-  "f6":          { "name": "F6",                   "domain": "f6.ru",                  "color": "#E4002B", "group": "comp" },
+  "f6":          { "name": "F6",                   "domain": "f6.ru",                  "color": "#E4002B" },
   "solar":       { "name": "Солар", "name_en": "Solar",                "domain": "rt-solar.ru",            "color": "#FF6B00" },
   "microsoft":   { "name": "Microsoft",            "domain": "microsoft.com",          "color": "#0078D4" },
   "google":      { "name": "Google Threat Intelligence", "domain": "cloud.google.com", "color": "#4285F4" },

@@ -2,7 +2,7 @@
 // Сборщик добавляет новые строки сразу под якорем и обновляет "updated" и "build".
 window.RDB_MANIFEST = {
   "updated": "2026-11-30T09:30:00+03:00",
-  "build": "2026-11-30.1",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
+  "build": "2026-11-30.9",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
   "last_run_note": "+32: Microsoft, Check Point, Google GTIG и Unit 42 об агентных ИИ-фреймворках (ARTEX, CAIRN, PentAGI) в реальных атаках; Google о трендах уязвимостей в эпоху ИИ, ARMORY CASTLE (vCenter/BeyondTrust), LLMJacking, ботнете XCPE; ESET (Turla Cereal, Gorbag, SlippyNunchucks, Amatera, MythicRatatoskr); Check Point (Volant Manticore, CopperDragon, обход Lockdown Mode в ChatGPT); Proofpoint (BluePhishing, TA419); Unit 42 (вишинг Com, холодильные системы в Европе, OAuth, ритейл); Solar 4RAYS (уязвимости Q3, стилеры под GTA VI); Kaspersky (опрос об интегрированной защите); arXiv: SCAN-MCP, MobiBound, LLM в пентесте.",
   "reports": [
         {"id": "2026-11-wavestone-cert-report", "url": "https://www.wavestone.com/en/insight/2026-wavestone-cert-report/", "title": "CERT-W Report 2026: Incident response in an AI-accelerated threat landscape", "added": "2026-11-25"},

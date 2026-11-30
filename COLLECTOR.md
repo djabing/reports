@@ -29,7 +29,7 @@
    тоже сюда — через поле `"group": "intl"` в самом отчёте.
 3. **Вендоры ИБ** (раздел «Вендоры ИБ») — CrowdStrike, Unit 42, Mandiant/Google, Microsoft, Trellix, Check Point, ESET, Sophos,
    Trend Micro, Proofpoint, Elastic, Acronis, Lumen, Forescout, Apiiro, CloudSEK, Securonix, Tenable, Qualys, GuidePoint,
-   ReliaQuest, Anthropic, BI.ZONE, Солар (4RAYS), Fortinet (FortiGuard Labs), ZeroFox, Cisco Talos, Rapid7, SentinelOne,
+   ReliaQuest, Anthropic, BI.ZONE, Солар (4RAYS), Positive Technologies (PT ESC и др., vendor `pt`), F6, Fortinet (FortiGuard Labs), ZeroFox, Cisco Talos, Rapid7, SentinelOne,
    Zscaler, Netskope, Okta, Cloudflare, Akamai, Fortra, Arctic Wolf, Huntress, Sekoia (Recorded Future не добавляем — запрещён, раздел 4).
    Список не исчерпывающий: отчёт нового вендора добавляем, если в нём есть собственные данные об угрозах.
    Рыночные оценки аналитических агентств по классам решений ИБ (Gartner Magic Quadrant, Forrester Wave, IDC MarketScape —
@@ -43,8 +43,6 @@
    `confidence` (`high` / `medium-high` / `medium` / `medium-low` / `low` — насколько выводы обоснованы),
    `limits` (ограничения: размер выборки, лабораторные условия, конфликт интересов, воспроизводимость) и `en.limits`.
    Выжимку делаем по полному тексту (arXiv открыт), цифры сверяем с PDF. Новое издание — вендор с `"group": "res"`.
-5. **Конкуренты** (скрытый раздел) — Positive Technologies и всё аффилированное с PT (PT ESC и т. п.), F6. Их отчёты
-   добавляются, но только в этот раздел (по vendor `pt` / `f6`, раздел задан в `data/vendors.js`).
 
 **Как искать (обязательно оба способа):**
 1. По списку источников выше — разделы исследований и блоги вендоров.
