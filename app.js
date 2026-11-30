@@ -23,12 +23,12 @@ const GROUPS = {
   main: { name: "Вендоры ИБ",              hint: "аналитика ИБ-вендоров и исследовательских центров" },
   kasp: { name: "Kaspersky",               hint: "исследования «Лаборатории Касперского»: Securelist, GReAT, ICS CERT, GERT, Digital Footprint Intelligence" },
   intl: { name: "Международная аналитика", hint: "консалтинг, аналитические агентства, международные организации и флагманские годовые исследования" },
-  res:  { name: "Научные исследования",    hint: "академические статьи и препринты по безопасности ИИ и киберзащите — с оценкой достоверности и ограничений" },
-  comp: { name: "Конкуренты",              hint: "Positive Technologies и аффилированные компании, F6 — отдельно от основной ленты" }
+  res:  { name: "Научные исследования",    hint: "академические статьи и препринты по безопасности ИИ и киберзащите — с оценкой достоверности и ограничений" }
 };
 const TAB_HINT = { intl: "консалтинг, агентства, регуляторы", kasp: "GReAT, ICS CERT, GERT, Securelist", main: "аналитика других ИБ-вендоров", res: "arXiv, конференции, журналы" };
-const SLUG = { intl: "international", kasp: "kaspersky", main: "vendors", res: "research", comp: "competitors" };
-const BY_SLUG = Object.fromEntries(Object.entries(SLUG).map(([k, v]) => [v, k]));
+const SLUG = { intl: "international", kasp: "kaspersky", main: "vendors", res: "research" };
+/* старые ссылки на бывший раздел «Конкуренты» открывают «Вендоры ИБ» */
+const BY_SLUG = Object.assign(Object.fromEntries(Object.entries(SLUG).map(([k, v]) => [v, k])), { competitors: "main" });
 /* Подписи читалки на английском (для англ. версии международных отчётов) */
 const EN_UI = { "Коротко": "TL;DR", "Ключевые цифры": "Key figures", "О чём отчёт": "About the report", "Главные выводы": "Key findings",
   "Почему это важно": "Why it matters", "Ограничения и достоверность": "Limitations and confidence", "Что сделать · чек-лист": "What to do · checklist", "Открыть оригинал ↗": "Open original ↗" };
@@ -37,7 +37,7 @@ const I18N = {
   "Ландшафт угроз":"Threat landscape","Вымогатели":"Ransomware","APT и кампании":"APT & campaigns","Уязвимости":"Vulnerabilities",
   "ИИ и угрозы":"AI & threats","Отраслевой":"Industry","Прогноз":"Forecast","АСУ ТП / OT":"ICS / OT","Мобильные угрозы":"Mobile threats",
   "Фишинг и мошенничество":"Phishing & fraud","Другое":"Other",
-  "Вендоры ИБ":"Security vendors","Международная аналитика":"International research","Конкуренты":"Competitors",
+  "Вендоры ИБ":"Security vendors","Международная аналитика":"International research",
   "аналитика ИБ-вендоров и исследовательских центров":"research by security vendors and research centres",
   "исследования «Лаборатории Касперского»: Securelist, GReAT, ICS CERT, GERT, Digital Footprint Intelligence":"Kaspersky research: Securelist, GReAT, ICS CERT, GERT, Digital Footprint Intelligence",
   "консалтинг, аналитические агентства, международные организации и флагманские годовые исследования":"consultancies, analyst firms, international bodies and flagship annual studies",
@@ -275,8 +275,6 @@ function renderSide(){
     `<button class="chip ${S.tag && norm(S.tag)===norm(x.t)?"active":""}" data-tag="${esc(x.t)}">${esc(LB(x.t))} <span style="opacity:.55">${x.n}</span></button>`).join("") + `</div>`;
 
   h += `<div class="hint" style="margin-top:26px"><span><span class="kbd">/</span> ${L("поиск")}</span><span><span class="kbd">j</span><span class="kbd">k</span> ${L("навигация")}</span><span><span class="kbd">Enter</span> ${L("открыть")}</span><span><span class="kbd">f</span> ${L("в избранное")}</span></div>`;
-  const nc = gc("comp");
-  if (nc && S.group !== "comp") h += `<button class="ghost-link" data-group="comp" title="${esc(L(GROUPS.comp.hint))}">${L(GROUPS.comp.name)} · ${nc}</button>`;
   $("#side").innerHTML = h;
   $("#side").querySelectorAll(".logo").forEach(l => { l.style.width = "22px"; l.style.height = "22px"; l.style.fontSize = "22px"; l.style.borderRadius = "6px"; });
 }
@@ -320,9 +318,7 @@ function renderMain(){
   const unread = POOL.filter(r => !readSet.has(r.id)).length;
   const G = GROUPS[S.group];
   const gc = g => ALL.filter(r => groupOf(r) === g).length;
-  let h = S.group === "comp"
-    ? `<div class="grp-head muted"><h2>${L(G.name)}</h2><p>${L(G.hint)}</p><button class="chip" data-group="intl">${L("← К основной ленте")}</button></div>`
-    : `<nav class="grp-tabs" role="tablist" aria-label="${L("Раздел библиотеки")}">` + ["intl", "kasp", "main", "res"].map(g =>
+  let h = `<nav class="grp-tabs" role="tablist" aria-label="${L("Раздел библиотеки")}">` + ["intl", "kasp", "main", "res"].map(g =>
         `<button role="tab" aria-selected="${S.group===g}" class="grp-tab${S.group===g?" on":""}" data-group="${g}">
           <span class="t-top"><span class="t-name">${L(GROUPS[g].name)}</span><span class="t-short">${L(TAB_SHORT[g])}</span><span class="t-cnt">${gc(g)}</span></span>
           <span class="t-hint">${L(TAB_HINT[g])}</span></button>`).join("") + `</nav>` +
