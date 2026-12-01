@@ -96,5 +96,14 @@ window.RDB_VENDORS = {
   "datadog":     { "name": "Datadog Security Labs", "domain": "datadoghq.com",         "color": "#632CA6" },
   "redsecurity": {"name":"RED Security","domain":"redsecurity.ru","color":"#E82235"},
   "semperis":    { "name": "Semperis",             "domain": "semperis.com",           "color": "#E8433A" },
+  "ecb": {"name": "Европейский центральный банк (ЕЦБ)", "name_en": "European Central Bank (ECB)", "domain": "ecb.europa.eu", "color": "#003299", "group": "intl"},
+  "bis": {"name": "Банк международных расчётов (BIS)", "name_en": "Bank for International Settlements (BIS)", "domain": "bis.org", "color": "#1F3A68", "group": "intl"},
+  "ncscnz": {"name": "NCSC (Новая Зеландия)", "name_en": "NCSC (New Zealand)", "domain": "ncsc.govt.nz", "color": "#00467F", "group": "intl"},
+  "groupib": {"name": "Group-IB", "domain": "group-ib.com", "color": "#E2231A"},
+  "rapid7": {"name": "Rapid7", "domain": "rapid7.com", "color": "#F26B21"},
+  "cloudflare": {"name": "Cloudflare", "domain": "cloudflare.com", "color": "#F38020"},
+  "akamai": {"name": "Akamai", "domain": "akamai.com", "color": "#0096D6"},
+  "arcticwolf": {"name": "Arctic Wolf", "domain": "arcticwolf.com", "color": "#1B365D"},
+  "irregular": {"name": "Irregular", "domain": "irregular.com", "color": "#1A1A1A"},
   // NEW-VENDOR-ANCHOR (не удалять: сборщик вставляет новых вендоров над этой строкой)
 };
