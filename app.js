@@ -55,7 +55,7 @@ const I18N = {
   "в разделе":"in section","за 7 дней":"in 7 days","не прочитано":"unread",
   "← К основной ленте":"← Back to main feed","Раздел библиотеки":"Library section","Язык выжимок":"Summary language",
   "Выжимки:":"Summaries:","Сортировка":"Sort",
-  "По дате публикации":"By publication date","По дате добавления":"By date added","По важности":"By importance","По вендору":"By vendor",
+  "По дате публикации":"By publication date","По дате добавления":"By date added","Недавно добавлен на портал":"Recently added to the portal","По важности":"By importance","По вендору":"By vendor",
   "Карточки":"Cards","Список":"List",
   "Библиотека пока пуста":"The library is empty","Запустите задачу «Сбор ИБ-отчётов» в Claude — она найдёт и добавит свежие отчёты.":"Run the report collection task in Claude to add fresh reports.",
   "Ничего не найдено":"Nothing found","Измените фильтры или поисковый запрос.":"Change the filters or the search query.",
@@ -108,7 +108,7 @@ const S = {
   view: store.get("view", "all"),         // all | new | unread | fav | top
   type: null, vendor: null, tag: null,
   q: "",
-  sort: ["date", "importance", "vendor"].includes(store.get("sort", "date")) ? store.get("sort", "date") : "date",
+  sort: ["date", "added", "importance", "vendor"].includes(store.get("sort", "date")) ? store.get("sort", "date") : "date",
   layout: store.get("layout", "cards"),
   kb: -1, open: null
 };
@@ -177,6 +177,17 @@ function fmtDate(r){
 }
 /* «новый» — по дате выхода отчёта, а не по дате добавления на портал.
    Если известен только месяц (или год), отчёт считается новым, пока идёт этот месяц и он добавлен недавно. */
+/* метка «НОВОЕ» — отчёт недавно добавлен на портал (сегодня и за 2 предыдущих дня), независимо от даты выхода */
+const FRESH_DAYS = 3;
+function isFresh(r){
+  const a = Date.parse((r.added || "") + "T00:00:00"); if (isNaN(a)) return false;
+  const d = new Date(); d.setHours(0, 0, 0, 0);
+  return d - a < FRESH_DAYS * DAY;
+}
+function fmtAdded(r){
+  const m = String(r.added || "").split("-");
+  return m.length === 3 ? (+m[2]) + " " + (S.ui === "en" ? MONTHS_G_EN : MONTHS_G)[+m[1]-1] + " " + m[0] : "—";
+}
 function isNew(r, days){
   const p = String(r.published || ""), now = Date.now();
   if (/^\d{4}-\d{2}-\d{2}$/.test(p)){ const t = Date.parse(p + "T00:00:00"); return !isNaN(t) && now - t <= days * DAY && now - t >= -DAY; }
@@ -237,6 +248,7 @@ function apply(){
   const terms = norm(S.q).split(/\s+/).filter(Boolean);
   if (terms.length) L = L.filter(r => { const h = haystack(r); return terms.every(t => h.includes(t)); });
   if (S.sort === "date") L.sort((a, b) => sortKey(b).localeCompare(sortKey(a)) || (b.added||"").localeCompare(a.added||""));
+  if (S.sort === "added") L.sort((a, b) => (b.added||"").localeCompare(a.added||"") || sortKey(b).localeCompare(sortKey(a)));
   if (S.sort === "vendor") L.sort((a, b) => vendorOf(a).name.localeCompare(vendorOf(b).name, S.ui) || sortKey(b).localeCompare(sortKey(a)));
   if (S.sort === "importance") L.sort((a, b) => (b.importance||0) - (a.importance||0) || sortKey(b).localeCompare(sortKey(a)));
   LIST = L;
@@ -292,7 +304,7 @@ function card(r, i){
   const v = vendorOf(r), title = r.title_ru || r.title, orig = r.title_ru && r.title && r.title_ru !== r.title ? r.title : "";
   return `<article class="card ${readSet.has(r.id)?"read":""} ${S.kb===i?"kb":""}" data-i="${i}" style="--vc:${esc(v.color)}" tabindex="0">
     <div class="c-head">${logo(v)}<div><div class="c-vendor">${esc(v.name)}</div><div class="c-date">${esc(fmtDate(r))}</div></div>
-      <div class="c-flags">${isNew(r, 2) ? `<span class="badge-new">${L("НОВОЕ")}</span>` : ""}${(r.importance||0) >= 3 ? `<span class="imp" title="${L("Важный отчёт")}">▲</span>` : ""}
+      <div class="c-flags">${isFresh(r) ? `<span class="badge-new" title="${L("Недавно добавлен на портал")}">${L("НОВОЕ")}</span>` : ""}${(r.importance||0) >= 3 ? `<span class="imp" title="${L("Важный отчёт")}">▲</span>` : ""}
       <button class="star ${favSet.has(r.id)?"on":""}" data-fav="${esc(r.id)}" title="${L("В избранное (f)")}">${starSvg(favSet.has(r.id))}</button></div></div>
     <h3 class="c-title">${esc(title)}</h3>${orig ? `<div class="c-orig">${esc(orig)}</div>` : ""}
     <div class="c-tldr">${esc(r.tldr)}</div>
@@ -306,7 +318,7 @@ function row(r, i){
   const v = vendorOf(r);
   return `<div class="row ${readSet.has(r.id)?"read":""} ${S.kb===i?"kb":""}" data-i="${i}">
     ${logo(v)}<div class="r-vendor">${esc(v.name)}</div>
-    <div style="min-width:0"><div class="r-title">${isNew(r,2)?`<span class="badge-new" style="margin-right:6px">${L("НОВОЕ")}</span>`:""}${esc(r.title_ru || r.title)}</div><div class="r-tldr">${esc(r.tldr)}</div></div>
+    <div style="min-width:0"><div class="r-title">${isFresh(r)?`<span class="badge-new" style="margin-right:6px">${L("НОВОЕ")}</span>`:""}${esc(r.title_ru || r.title)}</div><div class="r-tldr">${esc(r.tldr)}</div></div>
     <div class="r-type">${typeBadge(r)}</div><div class="r-date">${esc(fmtDate(r))}</div></div>`;
 }
 const starSvg = on => `<svg width="18" height="18" viewBox="0 0 24 24" fill="${on?"currentColor":"none"}" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9z"/></svg>`;
@@ -339,6 +351,7 @@ function renderMain(){
   h += `<div class="toolbar"><span class="title">${names[S.view]}</span><span class="chip">${LIST.length}</span>${act.join("")}<span class="spacer"></span>
     <select class="sel" id="sort" aria-label="${L("Сортировка")}">
       <option value="date" ${S.sort==="date"?"selected":""}>${L("По дате публикации")}</option>
+      <option value="added" ${S.sort==="added"?"selected":""}>${L("По дате добавления")}</option>
       <option value="importance" ${S.sort==="importance"?"selected":""}>${L("По важности")}</option>
       <option value="vendor" ${S.sort==="vendor"?"selected":""}>${L("По вендору")}</option></select>
     <div class="seg"><button data-layout="cards" class="${S.layout==="cards"?"on":""}">${L("Карточки")}</button><button data-layout="list" class="${S.layout==="list"?"on":""}">${L("Список")}</button></div></div>`;
@@ -352,6 +365,7 @@ function renderMain(){
     LIST.forEach((r, i) => {
       const key = S.sort === "vendor" ? vendorOf(r).name
         : S.sort === "importance" ? L(["Обычные","Обычные","Заметные","Важные"][r.importance||0])
+        : S.sort === "added" ? L("Добавлено") + " " + fmtAdded(r)
         : (() => { const k = sortKey(r); return r.date_precision === "year" ? k.slice(0,4) + " · " + L("дата не уточнена") : (S.ui === "en" ? MONTHS_EN : MONTHS)[+k.slice(5,7)-1] + " " + k.slice(0,4); })();
       const g = groups[groups.length-1];
       if (!g || g.key !== key) groups.push({ key, items: [[r, i]] }); else g.items.push([r, i]);

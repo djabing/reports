@@ -2,7 +2,7 @@
 // Сборщик добавляет новые строки сразу под якорем и обновляет "updated" и "build".
 window.RDB_MANIFEST = {
   "updated": "2026-12-01T08:09:50+03:00",
-  "build": "2026-12-01.2",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
+  "build": "2026-12-01.9",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
   "last_run_note": "+1: Acronis Cyberthreats Update November 2026 (телеметрия октября); Irregular: исправлены дата на 26.11, название, первоисточник и границы лабораторного эксперимента.",
   "reports": [
         {"id": "2026-11-wavestone-cert-report", "url": "https://www.wavestone.com/en/insight/2026-wavestone-cert-report/", "title": "CERT-W Report 2026: Incident response in an AI-accelerated threat landscape", "added": "2026-11-25"},
