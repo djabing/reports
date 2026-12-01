@@ -1,9 +1,9 @@
 // Реестр отчётов. Каждая строка = файл data/reports/<id>.js.
 // Сборщик добавляет новые строки сразу под якорем и обновляет "updated" и "build".
 window.RDB_MANIFEST = {
-  "updated": "2026-12-01T10:30:00+03:00",
-  "build": "2026-12-01.1",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
-  "last_run_note": "+38: Kaspersky — прогноз KSB по ИИ на 2027, SOC Files (Storm-2603/SharePoint), безопасность виртуализации; F6 (9 APT-групп с ИИ против России, RatHat, утечки Q3), PT (StingyBasilisk), Солар (JSOC и WAF за 9 месяцев, NGC5081, AURA); Unit 42 (CyberAv3ngers), Cisco Talos (агентный рой, UAT-12643), Group-IB (MadApe, DarkLunnen), Arctic Wolf (BlueNoroff), CrowdStrike, Cloudflare DDoS Q3, Akamai, Rapid7 Q3, Irregular; Forrester Wave (Agentic Development Security, Proactive Security Platforms), Gartner (ИИ-агенты в I&O, дипфейки, EMQ AI AppSec), ЕЦБ, BIS, NCSC NZ; arXiv: 8 препринтов о безопасности ИИ-агентов, macOS-ВПО и др.",
+  "updated": "2026-12-01T08:09:50+03:00",
+  "build": "2026-12-01.2",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
+  "last_run_note": "+1: Acronis Cyberthreats Update November 2026 (телеметрия октября); Irregular: исправлены дата на 26.11, название, первоисточник и границы лабораторного эксперимента.",
   "reports": [
         {"id": "2026-11-wavestone-cert-report", "url": "https://www.wavestone.com/en/insight/2026-wavestone-cert-report/", "title": "CERT-W Report 2026: Incident response in an AI-accelerated threat landscape", "added": "2026-11-25"},
     {"id": "2026-11-gao-ai-cybersecurity", "url": "https://www.gao.gov/products/gao-27-108458", "title": "AI and Cybersecurity: Technologies Can Magnify Cyberattacks and Enhance Cyber Defense", "added": "2026-11-25"},
@@ -15,6 +15,7 @@ window.RDB_MANIFEST = {
     {"id": "2026-11-infratrust-pulse-november", "url": "https://pulse.infra-trust.org/november-2026/", "title": "InfraTrust Pulse November 2026: What to Patch First", "added": "2026-11-26"},
     {"id": "2026-11-redsecurity-ai-crime-services", "url": "https://redsecurity.ru/news/kazhdoe-trete-obyavlenie-ob-ii-na-tenevykh-forumakh-predlagaet-gotovyy-servis-dlya-kiberprestupnikov", "title": "RED Security: Каждое третье объявление об ИИ на теневых форумах предлагает готовый сервис для киберпреступников", "added": "2026-11-28"},
     // NEW-REPORT-ANCHOR (не удалять: сборщик вставляет новые записи под этой строкой)
+    {"id": "2026-11-acronis-cyberthreats-update-november", "url": "https://www.acronis.com/en/tru/posts/acronis-cyberthreats-update-november-2026/", "title": "Acronis Cyberthreats Update, November 2026", "added": "2026-12-01"},
     {"id": "2026-11-forrester-wave-agentic-development-security-q4-2026", "url": "https://www.forrester.com/blogs/agentic-development-security-picks-up-where-traditional-security-tools-leave-off/", "title": "The Forrester Wave: Agentic Development Security Tools, Q4 2026", "added": "2026-12-01"},
     {"id": "2026-11-ecb-fsr-cyber-ai-nexus", "url": "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/special/html/ecb.fsrart202611_02~8cca80a3c3.en.html", "title": "Decoding the cyber-AI nexus (Financial Stability Review, November 2026 — special feature)", "added": "2026-12-01"},
     {"id": "2026-11-gartner-io-ai-agent-governance", "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-16-gartner-weak-artificial-intelligence-governance-will-lead-to-business-critical-service-disruptions-for-40-percent-of-infrastructure-and-operations-organizations-by-2028", "title": "Gartner Says Weak AI Governance Will Lead to Business-Critical Service Disruptions for 40% of I&O Organizations by 2028", "added": "2026-12-01"},
@@ -43,7 +44,7 @@ window.RDB_MANIFEST = {
     {"id": "2026-11-arxiv-parsegap-coding-agent-shell-gates", "url": "https://arxiv.org/abs/2611.29546", "title": "ParseGap: Testing What Coding Agents Authorize and What Shells Execute", "added": "2026-12-01"},
     {"id": "2026-11-arxiv-security-prompts-ai-web-apps", "url": "https://arxiv.org/abs/2611.28408", "title": "The Effect of Security-Focused Prompts on Reported Findings: A Controlled Experiment on 400 AI-Generated Web Applications", "added": "2026-12-01"},
     {"id": "2026-11-unit42-cyberav3ngers-water", "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/", "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting", "added": "2026-12-01"},
-    {"id": "2026-11-irregular-agents-tripwire", "url": "https://www.helpnetsecurity.com/2026/11/30/ai-agents-bypass-controls-irregular-testing/", "title": "AI agents shrugged off stop warnings and grabbed restricted data in 107 of 120 runs", "added": "2026-12-01"},
+    {"id": "2026-11-irregular-agents-tripwire", "url": "https://irregular.cv/research/monitoring-as-feedback", "title": "Monitoring as Feedback: How AI Agents Learn to Work Around Controls", "added": "2026-12-01"},
     {"id": "2026-11-cisco-talos-agentic-swarm", "url": "https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/", "title": "The Great Escape: Tradecraft insights from an agentic swarm", "added": "2026-12-01"},
     {"id": "2026-11-groupib-madape-device-code", "url": "https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/", "title": "MadApe: The Code That Opens the Door", "added": "2026-12-01"},
     {"id": "2026-11-cisco-talos-uat-12643", "url": "https://blog.talosintelligence.com/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing/", "title": "UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing", "added": "2026-12-01"},
