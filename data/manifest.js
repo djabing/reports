@@ -1,9 +1,9 @@
 // Реестр отчётов. Каждая строка = файл data/reports/<id>.js.
 // Сборщик добавляет новые строки сразу под якорем и обновляет "updated" и "build".
 window.RDB_MANIFEST = {
-  "updated": "2026-12-02T09:30:00+03:00",
-  "build": "2026-12-02.1",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
-  "last_run_note": "+10: Kaspersky — уязвимости и эксплойты Q3 2026, ICS CERT — ландшафт угроз АСУ Q3 2026; PT и ИТМО «ИИ и кибербезопасность 2027»; ESET TZRat; Unit 42 «Black October»; CloudSEK Rhysida Files; Group-IB — вербовка в Telegram; Okta — O-UNC-053/INCEPTION; arXiv — Parallax (клоакинг против ИИ-агентов) и abliterated-модели в киберзадачах.",
+  "updated": "2026-12-02T08:52:40+03:00",
+  "build": "2026-12-02.2",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
+  "last_run_note": "+1: Microsoft — CyberStrikeAI и Linux (01.12.2026); уточнены первоисточники и методология двух квартальных отчётов Kaspersky, добавлен русский PDF ICS CERT.",
   "reports": [
         {"id": "2026-11-wavestone-cert-report", "url": "https://www.wavestone.com/en/insight/2026-wavestone-cert-report/", "title": "CERT-W Report 2026: Incident response in an AI-accelerated threat landscape", "added": "2026-11-25"},
     {"id": "2026-11-gao-ai-cybersecurity", "url": "https://www.gao.gov/products/gao-27-108458", "title": "AI and Cybersecurity: Technologies Can Magnify Cyberattacks and Enhance Cyber Defense", "added": "2026-11-25"},
@@ -15,6 +15,7 @@ window.RDB_MANIFEST = {
     {"id": "2026-11-infratrust-pulse-november", "url": "https://pulse.infra-trust.org/november-2026/", "title": "InfraTrust Pulse November 2026: What to Patch First", "added": "2026-11-26"},
     {"id": "2026-11-redsecurity-ai-crime-services", "url": "https://redsecurity.ru/news/kazhdoe-trete-obyavlenie-ob-ii-na-tenevykh-forumakh-predlagaet-gotovyy-servis-dlya-kiberprestupnikov", "title": "RED Security: Каждое третье объявление об ИИ на теневых форумах предлагает готовый сервис для киберпреступников", "added": "2026-11-28"},
     // NEW-REPORT-ANCHOR (не удалять: сборщик вставляет новые записи под этой строкой)
+    {"id": "2026-12-microsoft-cyberstrikeai-linux", "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/", "title": "Threat actors use AI-assisted framework to target Linux systems", "added": "2026-12-02"},
     {"id": "2026-12-kaspersky-vulnerabilities-q3", "url": "https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/", "title": "Exploits and vulnerabilities in Q3 2026", "added": "2026-12-02"},
     {"id": "2026-12-kaspersky-ics-landscape-q3", "url": "https://ics-cert.kaspersky.com/publications/reports/2026/12/01/threat-landscape-for-industrial-automation-systems-q3-2026/", "title": "Threat landscape for industrial automation systems. Q3 2026", "added": "2026-12-02"},
     {"id": "2026-12-pt-itmo-ai-cybersecurity-2027", "url": "https://www.cnews.ru/news/line/2026-12-01_positive_technologies_i_itmo_v_darknete", "title": "ИИ и кибербезопасность 2027", "added": "2026-12-02"},
