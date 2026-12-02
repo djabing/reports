@@ -4,7 +4,7 @@ RDB.add({
   "title": "Threat landscape for industrial automation systems. Q3 2026",
   "title_ru": "Ландшафт угроз для систем промышленной автоматизации. III квартал 2026 года",
   "url": "https://ics-cert.kaspersky.com/publications/reports/2026/12/01/threat-landscape-for-industrial-automation-systems-q3-2026/",
-  "pdf_url": "https://ics-cert.kaspersky.com/media/Kaspersky-ICS-CERT-Threat-landscape-for-industrial-automation-systems-Q3-2026-En.pdf",
+  "pdf_url": "https://ics-cert.kaspersky.ru/media/Kaspersky-ICS-CERT-Threat-landscape-for-industrial-automation-systems-Q3-2026-Ru.pdf?download=1",
   "published": "2026-12-01",
   "date_precision": "day",
   "added": "2026-12-02",
@@ -71,8 +71,8 @@ RDB.add({
     "Ограничить доступ компьютеров АСУ в интернет, к почте и съёмным носителям — главным источникам угроз.",
     "Использовать EDR на узлах технологической сети и обучать ИБ-специалистов и OT-инженеров реагированию."
   ],
-  "why_it_matters": "Регулярный срез показывает, где угрозы преодолевают периметр промышленных сетей: рост в энергетике и всплеск самораспространяющегося ВПО в Восточной Азии требуют внимания к сегментации и съёмным носителям.",
-  "source_note": "Kaspersky ICS CERT, 01.12.2026, веб-версия и PDF. Данные — телеметрия Kaspersky Security Network с компьютеров АСУ клиентов; блокировка не означает успешную компрометацию. Отраслевые значения по России и рекомендации — по пресс-релизу «Лаборатории Касперского» (CNews, 01.12.2026).",
+  "why_it_matters": "Позволяет выбирать отраслевые приоритеты защиты АСУ и отслеживать изменения состава угроз. Рост отдельных категорий на фоне почти неизменной общей доли блокировок требует анализа конкретных путей доставки и отраслевой специфики.",
+  "source_note": "Проверены открытые веб-версии Kaspersky ICS CERT и русский PDF (93 страницы), публикация от 01.12.2026. Методика на страницах 91–93: анонимная телеметрия KSN с добровольным согласием, защищаемые Windows-компьютеры технологической инфраструктуры (SCADA, HMI, инженерные станции и др.). Это не измерение всех ПЛК или всех промышленных организаций. Общий размер выборки не раскрыт; блокировка не означает успешную компрометацию. Отраслевые значения по России в карточке дополнены сведениями пресс-релиза, переданного CNews 01.12.2026.",
   "en": {
     "tldr": "The share of ICS computers on which malicious objects were blocked rose slightly in Q3 2026 to 19.17%, still below the previous four years. Six of seven industries grew, electric power the most; East Asia rose to second place due to the self-propagating XRed backdoor.",
     "summary": "Kaspersky ICS CERT's quarterly report is based on telemetry from customers' ICS computers. Regional figures ranged from 7.9% in Northern Europe to 28% in Africa. East Asia (27.2%) displaced Southeast Asia (24.8%) from second place, gaining 5.37 pp. Biometrics remains the most affected sector (27.6%), while electric power showed the largest increase (+2.04 pp); only oil and gas declined. Malicious scripts and phishing pages remain the most common category (6.07%), and the share of ICS computers with blocked ransomware reached a four-quarter high. In Russia almost all indicators declined.",
@@ -108,7 +108,7 @@ RDB.add({
       "Restrict ICS computers' access to the internet, email and removable media, the main threat sources.",
       "Deploy EDR on OT network hosts and train security staff and OT engineers in incident response."
     ],
-    "why_it_matters": "This regular snapshot shows where threats get past the perimeter of industrial networks: growth in power utilities and a surge of self-propagating malware in East Asia call for attention to segmentation and removable media.",
-    "source_note": "Kaspersky ICS CERT, 1 December 2026, web version and PDF. Data: Kaspersky Security Network telemetry from customers' ICS computers; a block does not mean successful compromise. Russia-specific values and recommendations are from Kaspersky's press release (CNews, 1 December 2026)."
+    "why_it_matters": "Supports sector-specific ICS protection priorities and tracking changes in threat composition. Rising categories alongside a nearly flat overall blocking rate call for analysis of delivery paths and industry-specific exposure.",
+    "source_note": "Open Kaspersky ICS CERT web versions and the Russian PDF (93 pages) were checked; publication date 1 December 2026. Methodology on pages 91-93: anonymized opt-in KSN telemetry from protected Windows computers in technological infrastructure (SCADA, HMI, engineering stations and related roles). This does not measure every PLC or industrial organization. Overall sample size is undisclosed; a block does not mean successful compromise. Russia-specific industry figures in this card are supplemented by the press release carried by CNews on 1 December 2026."
   }
 });
