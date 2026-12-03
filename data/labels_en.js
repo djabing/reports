@@ -2,6 +2,7 @@
 // Ключ — метка как она записана в отчёте, значение — перевод. Метки без перевода показываются как есть.
 // Сборщик дописывает сюда переводы новых русских меток (см. COLLECTOR.md).
 window.RDB_LABELS_EN = {
+  "RMM-инструменты": "RMM tools", "ИИ-вредоносы": "AI-powered malware", "Транспорт и логистика": "Transport & logistics", "антифрод": "anti-fraud", "дети": "children", "киберполигон": "cyber range", "кража учётных данных": "credential theft", "криптоанализ": "cryptanalysis", "облачная идентификация": "cloud identity", "обход EDR": "EDR evasion", "обход песочниц": "sandbox evasion", "приватность": "privacy", "фишинг как услуга": "phishing-as-a-service",
   "латеральное перемещение": "lateral movement",
   "C2-фреймворки": "C2 frameworks", "шпионское ПО": "spyware", "Восточная Азия": "East Asia", "специальные возможности": "accessibility services", "Румыния": "Romania", "кража данных": "data theft", "вербовка": "recruitment", "влияние": "influence operations", "вишинг": "vishing", "вымогательство": "extortion", "веб-безопасность": "web security", "клоакинг": "cloaking", "измерения": "measurement", "наступательный ИИ": "offensive AI",
   "телеметрия": "telemetry", "защита конечных точек": "endpoint protection", "веб-угрозы": "web threats", "Молдова": "Moldova",
