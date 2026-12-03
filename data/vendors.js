@@ -105,5 +105,8 @@ window.RDB_VENDORS = {
   "akamai": {"name": "Akamai", "domain": "akamai.com", "color": "#0096D6"},
   "arcticwolf": {"name": "Arctic Wolf", "domain": "arcticwolf.com", "color": "#1B365D"},
   "irregular": {"name": "Irregular", "domain": "irregular.com", "color": "#1A1A1A"},
+  "aisi": {"name": "AI Security Institute (Великобритания)", "name_en": "AI Security Institute (UK)", "domain": "aisi.gov.uk", "color": "#1D3C6E", "group": "intl"},
+  "cccs": {"name": "Канадский центр кибербезопасности", "name_en": "Canadian Centre for Cyber Security", "domain": "cyber.gc.ca", "color": "#AF3C43", "group": "intl"},
+  "island": {"name": "Island", "domain": "island.io", "color": "#1B1F3B"},
   // NEW-VENDOR-ANCHOR (не удалять: сборщик вставляет новых вендоров над этой строкой)
 };
