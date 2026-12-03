@@ -1,9 +1,9 @@
 // Реестр отчётов. Каждая строка = файл data/reports/<id>.js.
 // Сборщик добавляет новые строки сразу под якорем и обновляет "updated" и "build".
 window.RDB_MANIFEST = {
-  "updated": "2026-12-03T08:40:00+03:00",
-  "build": "2026-12-03.1",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
-  "last_run_note": "+12: Kaspersky — VantaCore; Unit 42 — Neural Override, криптографический горизонт, PPLhost; AISI/NCSC — Zero Energy; Канадский центр кибербезопасности — ИИ-инструменты атак; Island — DevGating; BI.ZONE — Rare Werewolf и AntiFraud Q3; F6 — «повестки в суд» и Roblox; arXiv — массовое профилирование ИИ-агентами.",
+  "updated": "2026-12-03T08:45:54+03:00",
+  "build": "2026-12-03.2",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
+  "last_run_note": "Проверены первоисточники: DevGating — исправлено число пакетов (8 всего, 4 волны), добавлена ссылка Island и ограничения; Neural Override — уточнены степень реализации функций и отсутствие подтверждённых SCADA-атак. Дубли не добавлялись.",
   "reports": [
         {"id": "2026-11-wavestone-cert-report", "url": "https://www.wavestone.com/en/insight/2026-wavestone-cert-report/", "title": "CERT-W Report 2026: Incident response in an AI-accelerated threat landscape", "added": "2026-11-25"},
     {"id": "2026-11-gao-ai-cybersecurity", "url": "https://www.gao.gov/products/gao-27-108458", "title": "AI and Cybersecurity: Technologies Can Magnify Cyberattacks and Enhance Cyber Defense", "added": "2026-11-25"},
@@ -21,7 +21,7 @@ window.RDB_MANIFEST = {
     {"id": "2026-12-unit42-pplhost-edr-tampering", "url": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/", "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost", "added": "2026-12-03"},
     {"id": "2026-12-aisi-zero-energy-cyber-range", "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date", "title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date", "added": "2026-12-03"},
     {"id": "2026-11-cccs-ai-enabled-offensive-tools", "url": "https://www.cyber.gc.ca/en/news-events/cyber-threat-actors-increasingly-use-automated-ai-enabled-tools-cyber-attacks", "title": "Cyber threat actors increasingly use automated and AI-enabled tools in cyber attacks", "added": "2026-12-03"},
-    {"id": "2026-12-island-devgating-pypi", "url": "https://www.infosecurity-magazine.com/news/devgating-pypi-malware-devs/", "title": "DevGating: PyPI malware that stays locked until it reaches a developer", "added": "2026-12-03"},
+    {"id": "2026-12-island-devgating-pypi", "url": "https://www.island.io/blog/devgating-the-pypi-malware-that-stays-silent-until-it-finds-a-developer", "title": "DevGating: The PyPI Malware That Stays Silent Until It Finds a Developer", "added": "2026-12-03"},
     {"id": "2026-11-bizone-rare-werewolf-2026", "url": "https://bi.zone/news/v-2026-godu-kibershpiony-rare-werewolf-poluchili-dostup-k-infrastrukture-bolee-250-organizatsiy/", "title": "В 2026 году кибершпионы Rare Werewolf получили доступ к инфраструктуре более 250 организаций", "added": "2026-12-03"},
     {"id": "2026-12-bizone-antifraud-q3", "url": "https://bi.zone/news/privorot-na-perevod-chislo-moshennicheskikh-atak-pod-vidom-ezotericheskikh-uslug-vyroslo-v-7-raz/", "title": "Приворот на перевод: число мошеннических атак под видом эзотерических услуг выросло в 7 раз", "added": "2026-12-03"},
     {"id": "2026-12-arxiv-ai-agents-mass-profiling", "url": "https://arxiv.org/abs/2612.02638", "title": "AI Agents Enable Mass Profiling", "added": "2026-12-03"},

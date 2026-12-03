@@ -1,9 +1,9 @@
 RDB.add({
   "id": "2026-12-island-devgating-pypi",
   "vendor": "island",
-  "title": "DevGating: PyPI malware that stays locked until it reaches a developer",
+  "title": "DevGating: The PyPI Malware That Stays Silent Until It Finds a Developer",
   "title_ru": "Island: кампания DevGating в PyPI прячет нагрузку, пока пакет не окажется в реальной среде разработчика",
-  "url": "https://www.infosecurity-magazine.com/news/devgating-pypi-malware-devs/",
+  "url": "https://www.island.io/blog/devgating-the-pypi-malware-that-stays-silent-until-it-finds-a-developer",
   "pdf_url": "",
   "published": "2026-12-02",
   "date_precision": "day",
@@ -35,26 +35,26 @@ RDB.add({
     "T1546",
     "T1027"
   ],
-  "tldr": "Island описала кампанию в PyPI, где вредоносная нагрузка зашифрована ключом — именем модуля, загруженного в процесс Python жертвы. В песочнице, импортирующей пакет изолированно, такого модуля нет, и вредонос ничего не делает. С 25 сентября прошло четыре волны по восемь пакетов.",
-  "summary": "Пакеты — работающие утилиты (одна из них — парсер почты); вредоносная цепочка разделена между двумя пакетами от разных аккаунтов, поэтому ни один не выглядит вредоносным в одиночку. Island насчитала восемь слоёв обхода защит — от код-ревью и функционального тестирования до песочниц, сканирования конечных точек и репутации доменов. После запуска цепочка ставит стартовый хук Python, который переживает удаление пакета, в Linux может исполнять код из памяти и подтягивает следующие этапы с веб-сервиса для разработчиков. Текущая нагрузка — заглушка, но одна из ранних волн доставляла RAT. Хук затрагивает все процессы того же интерпретатора, включая CI-задачи с доступом к коду и облачным секретам. 1 декабря оператор опубликовал обновление одного из пакетов; на 2 декабря пакеты оставались в PyPI.",
+  "tldr": "Island исследовала восемь вредоносных PyPI-пакетов в четырёх волнах, четыре пакета ранее не описывались. Вредоносная нагрузка активируется, когда в процессе Python уже загружена определённая зависимость: изолированный импорт в песочнице может её не запустить.",
+  "summary": "Работающий почтовый пакет mailreader содержит нагрузку в default.config, а код её загрузки находится в confext от другого аккаунта. Имя загруженного модуля из дерева requests используется как ключ расшифровки. Авторы выделяют восемь слоёв обхода проверок: от разделения цепочки между пакетами до исполнения из памяти в Linux. Файл .pth обеспечивает запуск при старте Python и сохраняется после удаления пакета. В одной ранней волне оператор доставлял RAT; последующие данные C2 изменяемы, поэтому будущую нагрузку предсказать нельзя. Последняя описанная версия mailreader 2.7.2 опубликована 01.12.2026.",
   "key_findings": [
-    "Ключ расшифровки — имя модуля из уже запущенного процесса жертвы: такой приём привязки к окружению Island ранее не встречала.",
-    "Четыре волны по восемь пакетов с 25 сентября 2026 года, четыре из них ранее не описаны; у каждого — не более нескольких сотен загрузок на 16 ноября.",
-    "Цепочка разделена между двумя пакетами от разных аккаунтов, чтобы проверка по одному пакету ничего не показала.",
-    "Стартовый хук Python сохраняется после удаления пакета и может затронуть CI и другие сервисы с той же установкой Python."
+    "Активная кампания с 25.09.2026: четыре волны, восемь пакетов всего, из которых четыре описаны впервые. Это не четыре волны по восемь пакетов.",
+    "Ключ берётся из имени уже загруженного модуля requests: авторы выделяют этот источник ключа, а не сам общий приём привязки к окружению.",
+    "Восемь слоёв обхода включают разделение нагрузки и загрузчика между двумя пакетами от разных аккаунтов; отдельная проверка каждого может упустить цепочку.",
+    "Закрепление через .pth переживает удаление пакета и может затронуть CI-задачи и сервисы того же интерпретатора. Обновление mailreader от 01.12 сохранило вредоносную цепочку."
   ],
   "stats": [
     {
-      "value": "4×8",
-      "label": "волны вредоносных пакетов с 25.09.2026"
+      "value": "4 / 8",
+      "label": "волны / всего вредоносных пакетов"
     },
     {
       "value": "8",
-      "label": "слоёв обхода защитных средств"
+      "label": "описанных слоёв обхода проверок"
     },
     {
-      "value": "≤ сотен",
-      "label": "загрузок каждого пакета на 16.11.2026"
+      "value": "4",
+      "label": "пакета, описанных впервые"
     }
   ],
   "recommendations": [
@@ -62,29 +62,29 @@ RDB.add({
     "Отслеживать неожиданные стартовые файлы Python (.pth, sitecustomize) и интерпретаторы, запущенные из памяти.",
     "Запускать тесты пакетов с уже загруженными распространёнными библиотеками, а не в пустом окружении."
   ],
-  "why_it_matters": "Песочницы и сканеры реестров проверяют пакеты изолированно; привязка нагрузки к окружению разработчика обходит эту модель и угрожает CI-конвейерам и облачным секретам.",
-  "source_note": "Сайт island.io недоступен из среды сборщика: выжимка по материалу Infosecurity Magazine от 02.12.2026 с данными исследования Island и комментарием исследователя Офека Ронена. Число реальных заражений не установлено.",
+  "why_it_matters": "Показывает, почему проверку зависимостей стоит дополнять анализом их совместного поведения в реалистичном окружении и проверкой оставленного закрепления после удаления пакетов.",
+  "source_note": "Проверен полный первоисточник Island от 02.12.2026 (Idan Revivo, Ofek Ronen). Авторы исполнили только Linux-ветку mailreader; поведение Windows/macOS — по коду. colook и basic-crypt анализировались статически с офлайн-расшифровкой; их выполнение и ответы C2 не проверялись. Загрузки не равны заражениям: кто скачал и запускал ли пакет с нужной зависимостью, неизвестно. Четыре волны охватывают восемь пакетов всего. Отдельный PDF не указан.",
   "en": {
-    "tldr": "Island described a PyPI campaign in which the malicious payload is encrypted with a key taken from a module name loaded in the victim's Python process. A sandbox importing the package in isolation lacks that module, so nothing happens. Since 25 September there have been four waves of eight packages.",
-    "summary": "The packages are working utilities (one is a mail parser); the malicious chain is split between two packages from separate accounts so neither looks malicious alone. Island counted eight evasion layers, from code review and functional testing to sandboxing, endpoint scanning and domain reputation. Once run, the chain plants a Python startup hook that survives uninstalling the package, can run Python from memory on Linux and fetches later stages from an editable developer web service. The current payload is a placeholder, but an earlier wave delivered a RAT. The hook reaches every process using the same interpreter, including CI jobs with access to source code and cloud secrets. On 1 December the operator published an update to one package; as of 2 December the packages were still on PyPI.",
+    "tldr": "Island investigated eight malicious PyPI packages across four waves, including four previously undisclosed packages. A payload activates when a particular dependency is already loaded in the Python process; isolated sandbox imports can miss it.",
+    "summary": "The functional mail library mailreader carries its payload in default.config, while confext from another account loads it. A loaded module name from the requests dependency tree supplies the decryption key. The authors identify eight evasion layers, from splitting the chain across packages to in-memory Linux execution. A .pth file runs at Python startup and survives package removal. An earlier wave delivered a RAT; later C2 data is mutable, so future payloads cannot be predicted. The latest described mailreader version, 2.7.2, was published on 1 December 2026.",
     "key_findings": [
-      "The decryption key is a module name from the victim's already running process, an environment-keying trick Island had not seen before.",
-      "Four waves of eight packages since 25 September 2026, four of them previously unreported; each had at most a few hundred downloads as of 16 November.",
-      "The chain is split between two packages from different accounts so that checking one package reveals nothing.",
-      "The Python startup hook persists after uninstall and can affect CI and other services sharing the same Python installation."
+      "Active since 25 September 2026: four waves and eight packages in total, four newly disclosed. This is not four waves of eight packages each.",
+      "The key comes from the name of an already loaded requests module: the authors distinguish this key source, not the general concept of environmental keying.",
+      "Eight evasion layers include splitting payload and loader between two packages from different accounts; independent package checks can miss the chain.",
+      "Persistence via .pth survives uninstall and can affect CI jobs and services using the same interpreter. The 1 December mailreader update retained the malicious execution chain."
     ],
     "stats": [
       {
-        "value": "4x8",
-        "label": "waves of malicious packages since 25 Sep 2026"
+        "value": "4 / 8",
+        "label": "waves / total malicious packages"
       },
       {
         "value": "8",
-        "label": "layers of security control evasion"
+        "label": "documented evasion layers"
       },
       {
-        "value": "hundreds max",
-        "label": "downloads per package as of 16 Nov 2026"
+        "value": "4",
+        "label": "newly disclosed packages"
       }
     ],
     "recommendations": [
@@ -92,7 +92,7 @@ RDB.add({
       "Watch for unexpected Python startup files (.pth, sitecustomize) and interpreters launched from memory.",
       "Run package tests with common libraries already loaded rather than in an empty environment."
     ],
-    "why_it_matters": "Sandboxes and registry scanners check packages in isolation; keying the payload to a developer environment defeats that model and threatens CI pipelines and cloud secrets.",
-    "source_note": "island.io was unreachable from the collector environment: summary based on Infosecurity Magazine coverage of 2 December 2026 with Island's research data and comments from researcher Ofek Ronen. The number of real infections is unknown."
+    "why_it_matters": "Shows why dependency checks should be complemented by combined-behaviour analysis in realistic environments and checks for persistence left after package removal.",
+    "source_note": "Full Island primary source reviewed, published 2 December 2026 (Idan Revivo, Ofek Ronen). Only the Linux branch of mailreader was executed; Windows/macOS behaviour is code-derived. colook and basic-crypt were analyzed statically with offline decryption; execution and C2 responses were not tested. Downloads do not establish infections: downloaders and execution with the required dependency are unknown. Four waves cover eight packages total. No standalone PDF is listed."
   }
 });
