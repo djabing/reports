@@ -1,9 +1,9 @@
 // Реестр отчётов. Каждая строка = файл data/reports/<id>.js.
 // Сборщик добавляет новые строки сразу под якорем и обновляет "updated" и "build".
 window.RDB_MANIFEST = {
-  "updated": "2026-12-04T09:30:00+03:00",
-  "build": "2026-12-04.1",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
-  "last_run_note": "Добавлено 11: Kaspersky GReAT (EAGERBEE/PhantomNet и HelloNet), Sophos State of Ransomware in Enterprise 2026, Nokia Threat Intelligence Report 2026, прогнозы Group-IB на 2027, F6 (атаки на бухгалтеров, Hive0117), Solar WAF (добывающая отрасль), 5 работ arXiv (причины инцидентов в отчётах DFIR, следы вредоносных MCP-серверов, VishingArena, имена санитайзеров в LLM-триаже SAST, качество датасетов вредоносных npm).",
+  "updated": "2026-12-04T08:29:02+03:00",
+  "build": "2026-12-04.2",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
+  "last_run_note": "+1: Kaspersky DFI — прогноз угроз даркнета на 2027 год (03.12.2026); Nokia TIR 2026 — подтверждены первоисточники, выборка и официальная ссылка скачивания, уточнены ограничения.",
   "reports": [
         {"id": "2026-11-wavestone-cert-report", "url": "https://www.wavestone.com/en/insight/2026-wavestone-cert-report/", "title": "CERT-W Report 2026: Incident response in an AI-accelerated threat landscape", "added": "2026-11-25"},
     {"id": "2026-11-gao-ai-cybersecurity", "url": "https://www.gao.gov/products/gao-27-108458", "title": "AI and Cybersecurity: Technologies Can Magnify Cyberattacks and Enhance Cyber Defense", "added": "2026-11-25"},
@@ -15,6 +15,7 @@ window.RDB_MANIFEST = {
     {"id": "2026-11-infratrust-pulse-november", "url": "https://pulse.infra-trust.org/november-2026/", "title": "InfraTrust Pulse November 2026: What to Patch First", "added": "2026-11-26"},
     {"id": "2026-11-redsecurity-ai-crime-services", "url": "https://redsecurity.ru/news/kazhdoe-trete-obyavlenie-ob-ii-na-tenevykh-forumakh-predlagaet-gotovyy-servis-dlya-kiberprestupnikov", "title": "RED Security: Каждое третье объявление об ИИ на теневых форумах предлагает готовый сервис для киберпреступников", "added": "2026-11-28"},
     // NEW-REPORT-ANCHOR (не удалять: сборщик вставляет новые записи под этой строкой)
+    {"id": "2026-12-kaspersky-dfi-darknet-predictions-2027", "url": "https://www.kaspersky.ru/about/press-releases/rasprostranenie-vredonosnyh-ii-instrumentov-i-transformaciya-metodov-haktivistov-laboratoriya-kasperskogo-rasskazala-kakie-ugrozy-iz-darkneta-zhdut-biznes-v-2027-godu", "title": "Распространение вредоносных ИИ-инструментов и трансформация методов хактивистов: «Лаборатория Касперского» рассказала, какие угрозы из даркнета ждут бизнес в 2027 году", "added": "2026-12-04"},
     { "id": "2026-12-kaspersky-eagerbee-phantomnet-hellonet", "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/", "title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia", "added": "2026-12-04" },
     { "id": "2026-12-sophos-state-of-ransomware-enterprise-2026", "url": "https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-enterprise-2026", "title": "The State of Ransomware in Enterprise 2026", "added": "2026-12-04" },
     { "id": "2026-12-nokia-threat-intelligence-report-2026", "url": "https://www.nokia.com/newsroom/nokia-study-finds-ai-agents-now-instigating-network-attacks-as-threats-broaden/", "title": "Nokia Threat Intelligence Report 2026", "added": "2026-12-04" },
