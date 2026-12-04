@@ -2,8 +2,8 @@
 // Сборщик добавляет новые строки сразу под якорем и обновляет "updated" и "build".
 window.RDB_MANIFEST = {
   "updated": "2026-12-04T08:29:02+03:00",
-  "build": "2026-12-04.11",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
-  "last_run_note": "«Аналитика по России» без вендорских исследований (перенесены в «Вендоры ИБ»); +3: Б1 и Ассоциация ФинТех (защита ИИ), НАФИ (кибербезопасность МСБ, индекс цифровой грамотности).",
+  "build": "2026-12-04.12",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
+  "last_run_note": "+4 в «Аналитику по России»: ФСТЭК и НКЦКИ (SOC Forum 2026), ФСТЭК (итоги контроля КИИ, статистика БДУ), ВЦИОМ и Минцифры (мошеннические звонки).",
   "reports": [
         {"id": "2026-11-wavestone-cert-report", "url": "https://www.wavestone.com/en/insight/2026-wavestone-cert-report/", "title": "CERT-W Report 2026: Incident response in an AI-accelerated threat landscape", "added": "2026-11-25"},
     {"id": "2026-11-gao-ai-cybersecurity", "url": "https://www.gao.gov/products/gao-27-108458", "title": "AI and Cybersecurity: Technologies Can Magnify Cyberattacks and Enhance Cyber Defense", "added": "2026-11-25"},
@@ -15,6 +15,10 @@ window.RDB_MANIFEST = {
     {"id": "2026-11-infratrust-pulse-november", "url": "https://pulse.infra-trust.org/november-2026/", "title": "InfraTrust Pulse November 2026: What to Patch First", "added": "2026-11-26"},
     {"id": "2026-11-redsecurity-ai-crime-services", "url": "https://redsecurity.ru/news/kazhdoe-trete-obyavlenie-ob-ii-na-tenevykh-forumakh-predlagaet-gotovyy-servis-dlya-kiberprestupnikov", "title": "RED Security: Каждое третье объявление об ИИ на теневых форумах предлагает готовый сервис для киберпреступников", "added": "2026-11-28"},
     // NEW-REPORT-ANCHOR (не удалять: сборщик вставляет новые записи под этой строкой)
+    { "id": "2026-10-fstec-nkcki-kii-protection-soc-forum", "url": "https://www.comnews.ru/content/248126/2026-10-28/2026-w44/1009/uroven-zaschischennosti-kii-rastet-nedostatochno-bystro-fstek-i-nkcki", "title": "Защищённость КИИ: позиция ФСТЭК России и НКЦКИ на SOC Forum 2026", "added": "2026-12-04" },
+    { "id": "2026-01-fstec-kii-control-results-2025", "url": "https://www.cnews.ru/news/top/2026-01-29_fstek_otsenila_bezopasnost", "title": "Итоги государственного контроля безопасности значимых объектов КИИ за 2025 год", "added": "2026-12-04" },
+    { "id": "2026-07-fstec-bdu-vulnerabilities-h1", "url": "https://cisoclub.ru/statistika-uyazvimostej-bdu-fstek-2026-h1", "title": "Статистика уязвимостей за первое полугодие 2026 года по данным БДУ ФСТЭК", "added": "2026-12-04" },
+    { "id": "2026-02-wciom-mintsifry-fraud-calls", "url": "https://safe.cnews.ru/news/line/2026-02-16_mintsifry_bolshe_poloviny", "title": "«Не звони мне, не звони!»: нежелательные и мошеннические звонки", "added": "2026-12-04" },
     { "id": "2026-09-b1-ai-security-survey", "url": "https://b1.ru/analytics/b1-ai-security-survey-september-2026/", "title": "Искусственный интеллект под защитой: рождение рынка защиты ИИ", "added": "2026-12-04" },
     { "id": "2026-11-nafi-smb-cybersecurity-survey", "url": "https://safe.cnews.ru/news/line/2026-11-05_dve_treti_kompanij_malogo", "title": "Кибербезопасность малого и среднего бизнеса", "added": "2026-12-04" },
     { "id": "2026-03-nafi-digital-literacy-index-2025", "url": "https://www.cnews.ru/news/top/2026-03-02_rossiyane_sdayut_pozitsiipo", "title": "Индекс цифровой грамотности россиян — 2025", "added": "2026-12-04" },
