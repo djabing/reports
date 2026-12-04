@@ -122,5 +122,7 @@ window.RDB_VENDORS = {
   "mailfinance": { "name": "Финансы Mail", "name_en": "Mail Finance", "domain": "finance.mail.ru", "color": "#005FF9", "group": "ru" },
   "b1":          { "name": "Б1", "name_en": "B1", "domain": "b1.ru", "color": "#2E2E38", "group": "ru" },
   "nafi":        { "name": "НАФИ", "name_en": "NAFI Analytical Centre", "domain": "nafi.ru", "color": "#E4002B", "group": "ru" },
+  "fstec":       { "name": "ФСТЭК России", "name_en": "FSTEC of Russia", "domain": "fstec.ru", "color": "#1C3F7A", "group": "ru" },
+  "wciom":       { "name": "ВЦИОМ", "name_en": "VCIOM", "domain": "wciom.ru", "color": "#C8102E", "group": "ru" },
   // NEW-VENDOR-ANCHOR (не удалять: сборщик вставляет новых вендоров над этой строкой)
 };
