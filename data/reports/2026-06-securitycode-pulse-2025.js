@@ -12,7 +12,6 @@ RDB.add({
   "lang": "ru",
   "importance": 2,
   "tier": "analytics",
-  "group": "ru",
   "tags": [
     "рынок",
     "импортозамещение",
