@@ -21,7 +21,7 @@ const hostIn = (h, list) => (list || []).some(d => h === d || h.endsWith("." + d
 const errors = [], warns = [];
 const V = window.RDB_VENDORS || {}, M = window.RDB_MANIFEST || {};
 const TYPES = ["landscape","ransomware","apt","vulnerabilities","ai","industry","forecast","ics","mobile","phishing","other"];
-const GROUPS = ["intl","kasp","main","res"];
+const GROUPS = ["intl","ru","kasp","main","res"];
 const PUB = ["preprint","peer_reviewed"], CONF = ["high","medium-high","medium","medium-low","low"];
 const TIERS = ["key","analytics","case"];
 

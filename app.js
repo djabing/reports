@@ -23,10 +23,11 @@ const GROUPS = {
   main: { name: "Вендоры ИБ",              hint: "аналитика ИБ-вендоров и исследовательских центров" },
   kasp: { name: "Kaspersky",               hint: "исследования «Лаборатории Касперского»: Securelist, GReAT, ICS CERT, GERT, Digital Footprint Intelligence" },
   intl: { name: "Международная аналитика", hint: "консалтинг, аналитические агентства, международные организации и флагманские годовые исследования" },
+  ru:   { name: "Аналитика по России",     hint: "стратегическая аналитика по ИБ в России: регуляторы и госорганы, аналитические центры, исследования рынка и отраслевые опросы" },
   res:  { name: "Научные исследования",    hint: "академические статьи и препринты по безопасности ИИ и киберзащите — с оценкой достоверности и ограничений" }
 };
-const TAB_HINT = { intl: "консалтинг, агентства, регуляторы", kasp: "GReAT, ICS CERT, GERT, Securelist", main: "аналитика других ИБ-вендоров", res: "arXiv, конференции, журналы" };
-const SLUG = { intl: "international", kasp: "kaspersky", main: "vendors", res: "research" };
+const TAB_HINT = { intl: "консалтинг, агентства, регуляторы", kasp: "GReAT, ICS CERT, GERT, Securelist", main: "аналитика других ИБ-вендоров", res: "arXiv, конференции, журналы", ru: "регуляторы, рынок, опросы" };
+const SLUG = { intl: "international", ru: "russia", kasp: "kaspersky", main: "vendors", res: "research" };
 /* старые ссылки на бывший раздел «Конкуренты» открывают «Вендоры ИБ» */
 const BY_SLUG = Object.assign(Object.fromEntries(Object.entries(SLUG).map(([k, v]) => [v, k])), { competitors: "main" });
 /* Подписи читалки на английском (для англ. версии международных отчётов) */
@@ -44,6 +45,8 @@ const I18N = {
   "Positive Technologies и аффилированные компании, F6 — отдельно от основной ленты":"Positive Technologies and affiliates, F6 — kept apart from the main feed",
   "консалтинг, агентства, регуляторы":"consultancies, analysts, regulators","аналитика других ИБ-вендоров":"other security vendors",
   "Мировая":"Intl","Вендоры":"Vendors",
+  "Аналитика по России":"Russia","Россия":"Russia","регуляторы, рынок, опросы":"regulators, market, surveys",
+  "стратегическая аналитика по ИБ в России: регуляторы и госорганы, аналитические центры, исследования рынка и отраслевые опросы":"strategic cybersecurity analytics for Russia: regulators and government bodies, think tanks, market studies and industry surveys",
   "Научные исследования":"Research","Наука":"Research","arXiv, конференции, журналы":"arXiv, conferences, journals",
   "академические статьи и препринты по безопасности ИИ и киберзащите — с оценкой достоверности и ограничений":"academic papers and preprints on AI security and cyber defence — with confidence and limitations",
   "Препринт":"Preprint","Рецензированная статья":"Peer-reviewed paper","Издания":"Venues","Уверенность":"Confidence",
@@ -82,7 +85,7 @@ const L = s => (S.ui === "en" && I18N[s] !== undefined) ? I18N[s] : s;
 const P = (n, a, b, c, en1, enN) => S.ui === "en" ? (n === 1 ? en1 : enN) : plural(n, a, b, c);
 const MONTHS_EN = ["January","February","March","April","May","June","July","August","September","October","November","December"];
 const MONTHS_G_EN = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
-const TAB_SHORT = { intl: "Мировая", kasp: "Kaspersky", main: "Вендоры", res: "Наука" };
+const TAB_SHORT = { intl: "Мировая", kasp: "Kaspersky", main: "Вендоры", res: "Наука", ru: "Россия" };
 /* Научные исследования: статус публикации и уверенность в выводах */
 const PUB_STATUS = { preprint: "Препринт", peer_reviewed: "Рецензированная статья" };
 const CONFIDENCE = { high: "высокая", "medium-high": "средняя–высокая", medium: "средняя", "medium-low": "средняя–низкая", low: "низкая" };
@@ -276,7 +279,7 @@ function renderSide(){
 
   const vc = {}; POOL.forEach(r => { vc[r.vendor] = (vc[r.vendor]||0) + 1; });
   const vids = Object.keys(vc).sort((a, b) => vc[b] - vc[a] || vendorOf({vendor:a}).name.localeCompare(vendorOf({vendor:b}).name));
-  h += `<h4>${L(S.group === "intl" ? "Источники" : S.group === "kasp" ? "Команды" : S.group === "res" ? "Издания" : "Вендоры")} · ${vids.length}</h4>` + vids.map(id => {
+  h += `<h4>${L(S.group === "intl" || S.group === "ru" ? "Источники" : S.group === "kasp" ? "Команды" : S.group === "res" ? "Издания" : "Вендоры")} · ${vids.length}</h4>` + vids.map(id => {
     const r0 = POOL.find(r => r.vendor === id), v = vendorOf(r0);
     return `<button class="nav-item ${S.vendor===id?"on":""}" data-vendor="${esc(id)}">${logo(v)}<span class="nm">${esc(v.name)}</span><span class="cnt">${vc[id]}</span></button>`;
   }).join("");
@@ -330,7 +333,7 @@ function renderMain(){
   const unread = POOL.filter(r => !readSet.has(r.id)).length;
   const G = GROUPS[S.group];
   const gc = g => ALL.filter(r => groupOf(r) === g).length;
-  let h = `<nav class="grp-tabs" role="tablist" aria-label="${L("Раздел библиотеки")}">` + ["intl", "kasp", "main", "res"].map(g =>
+  let h = `<nav class="grp-tabs" role="tablist" aria-label="${L("Раздел библиотеки")}">` + ["intl", "ru", "kasp", "main", "res"].map(g =>
         `<button role="tab" aria-selected="${S.group===g}" class="grp-tab${S.group===g?" on":""}" data-group="${g}">
           <span class="t-top"><span class="t-name">${L(GROUPS[g].name)}</span><span class="t-short">${L(TAB_SHORT[g])}</span><span class="t-cnt">${gc(g)}</span></span>
           <span class="t-hint">${L(TAB_HINT[g])}</span></button>`).join("") + `</nav>` +
@@ -339,7 +342,7 @@ function renderMain(){
   h += `<section class="hero">
     <div class="kpi"><b>${POOL.length}</b><span>${P(POOL.length,"отчёт","отчёта","отчётов","report","reports")} ${L("в разделе")}</span></div>
     <div class="kpi accent"><b>${new7}</b><span>${P(new7,"новый","новых","новых","new","new")} ${L("за 7 дней")}</span></div>
-    <div class="kpi"><b>${vendors}</b><span>${S.group === "intl" ? P(vendors,"источник","источника","источников","source","sources") : S.group === "kasp" ? P(vendors,"команда","команды","команд","team","teams") : S.group === "res" ? P(vendors,"издание","издания","изданий","venue","venues") : P(vendors,"вендор","вендора","вендоров","vendor","vendors")}</span></div>
+    <div class="kpi"><b>${vendors}</b><span>${S.group === "intl" || S.group === "ru" ? P(vendors,"источник","источника","источников","source","sources") : S.group === "kasp" ? P(vendors,"команда","команды","команд","team","teams") : S.group === "res" ? P(vendors,"издание","издания","изданий","venue","venues") : P(vendors,"вендор","вендора","вендоров","vendor","vendors")}</span></div>
     <div class="kpi"><b>${unread}</b><span>${L("не прочитано")}</span></div></section>`;
 
   const names = { all:L("Все отчёты"), new:L("Новые за 7 дней"), unread:L("Непрочитанные"), fav:L("Избранное"), top:L("Главное") };

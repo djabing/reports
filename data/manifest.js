@@ -2,8 +2,8 @@
 // Сборщик добавляет новые строки сразу под якорем и обновляет "updated" и "build".
 window.RDB_MANIFEST = {
   "updated": "2026-12-04T08:29:02+03:00",
-  "build": "2026-12-04.2",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
-  "last_run_note": "+1: Kaspersky DFI — прогноз угроз даркнета на 2027 год (03.12.2026); Nokia TIR 2026 — подтверждены первоисточники, выборка и официальная ссылка скачивания, уточнены ограничения.",
+  "build": "2026-12-04.9",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
+  "last_run_note": "Новый раздел «Аналитика по России»: 10 исследований — ЦБ, МВД, ЦСР, Роскомнадзор, CNews Analytics, MWS Cloud, InfoWatch, K2/PT, «Код Безопасности», «Киберпротект», «Финансы Mail».",
   "reports": [
         {"id": "2026-11-wavestone-cert-report", "url": "https://www.wavestone.com/en/insight/2026-wavestone-cert-report/", "title": "CERT-W Report 2026: Incident response in an AI-accelerated threat landscape", "added": "2026-11-25"},
     {"id": "2026-11-gao-ai-cybersecurity", "url": "https://www.gao.gov/products/gao-27-108458", "title": "AI and Cybersecurity: Technologies Can Magnify Cyberattacks and Enhance Cyber Defense", "added": "2026-11-25"},
@@ -15,6 +15,17 @@ window.RDB_MANIFEST = {
     {"id": "2026-11-infratrust-pulse-november", "url": "https://pulse.infra-trust.org/november-2026/", "title": "InfraTrust Pulse November 2026: What to Patch First", "added": "2026-11-26"},
     {"id": "2026-11-redsecurity-ai-crime-services", "url": "https://redsecurity.ru/news/kazhdoe-trete-obyavlenie-ob-ii-na-tenevykh-forumakh-predlagaet-gotovyy-servis-dlya-kiberprestupnikov", "title": "RED Security: Каждое третье объявление об ИИ на теневых форумах предлагает готовый сервис для киберпреступников", "added": "2026-11-28"},
     // NEW-REPORT-ANCHOR (не удалять: сборщик вставляет новые записи под этой строкой)
+    { "id": "2026-11-cbr-obds-q3-2026", "url": "https://www.cbr.ru/analytics/ib/", "title": "Обзор отчётности об инцидентах информационной безопасности при переводе денежных средств, III квартал 2026", "added": "2026-12-04" },
+    { "id": "2026-06-csr-ib-market-2026-2031", "url": "https://www.csr.ru/ru/news/tssr-rossiyskiy-rynok-kiberbezopasnosti-prevysil-364-mlrd-rubley-i-k-2031-godu-mozhet-preodolet-otmetku-v-1-trillion/", "title": "Рынок ИБ в России. Текущее состояние и перспективы развития до 2031 года", "added": "2026-12-04" },
+    { "id": "2026-11-mws-ib-market-forecast-2026", "url": "https://www.kommersant.ru/doc/9081274", "title": "Прогноз рынка информационной безопасности России на 2026 год", "added": "2026-12-04" },
+    { "id": "2026-10-mvd-it-crime-9m-2026", "url": "https://www.vedomosti.ru/society/news/2026/10/30/1241609-chislo-it-prestuplenii-sokratilos", "title": "Состояние преступности в России за январь – сентябрь 2026 года: IT-преступления", "added": "2026-12-04" },
+    { "id": "2026-10-infowatch-official-attack-statistics", "url": "https://safe.cnews.ru/news/line/2026-10-16_eats_infowatch_vypustil_otchet", "title": "Статистика активности по отражению компьютерных атак и устранению источников угроз по официальным данным за 2024, 2025 и девять месяцев 2026 гг.", "added": "2026-12-04" },
+    { "id": "2026-08-rkn-personal-data-leaks-review", "url": "https://habr.com/ru/news/1071094/", "title": "Роскомнадзор: итоги контроля утечек персональных данных с 2025 года", "added": "2026-12-04" },
+    { "id": "2026-11-cnews-ib-rating-2026", "url": "https://www.cnews.ru/reviews/informatsionnaya_bezopasnost", "title": "Информационная безопасность 2026: рейтинг CNews Security", "added": "2026-12-04" },
+    { "id": "2026-05-k2-pt-cyber-resilience-survey", "url": "https://www.comnews.ru/content/245242/2026-05-13/2026-w20/1010/91-organizaciy-formiruyut-ib-strategiyu-bez-ucheta-biznes-riskov-i-vozmozhnykh-poter", "title": "Исследование киберустойчивости российских компаний", "added": "2026-12-04" },
+    { "id": "2026-06-securitycode-pulse-2025", "url": "https://safe.cnews.ru/news/line/2026-06-23_issledovanie_koda_bezopasnosti", "title": "Пульс 2025: российский рынок информационной безопасности", "added": "2026-12-04" },
+    { "id": "2026-06-cyberprotect-tenchat-resilience-survey", "url": "https://safe.cnews.ru/news/line/2026-06-19_issledovanie_kiberprotekta", "title": "Исследование готовности российских компаний к киберинцидентам", "added": "2026-12-04" },
+    { "id": "2026-10-mail-sodruzhestvo-fraud-survey", "url": "https://safe.cnews.ru/news/line/2026-10-05_rossiyane_rasskazalikak", "title": "Исследование финансовой грамотности и мошенничества", "added": "2026-12-04" },
     {"id": "2026-12-kaspersky-dfi-darknet-predictions-2027", "url": "https://www.kaspersky.ru/about/press-releases/rasprostranenie-vredonosnyh-ii-instrumentov-i-transformaciya-metodov-haktivistov-laboratoriya-kasperskogo-rasskazala-kakie-ugrozy-iz-darkneta-zhdut-biznes-v-2027-godu", "title": "Распространение вредоносных ИИ-инструментов и трансформация методов хактивистов: «Лаборатория Касперского» рассказала, какие угрозы из даркнета ждут бизнес в 2027 году", "added": "2026-12-04"},
     { "id": "2026-12-kaspersky-eagerbee-phantomnet-hellonet", "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/", "title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia", "added": "2026-12-04" },
     { "id": "2026-12-sophos-state-of-ransomware-enterprise-2026", "url": "https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-enterprise-2026", "title": "The State of Ransomware in Enterprise 2026", "added": "2026-12-04" },

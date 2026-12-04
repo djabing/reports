@@ -27,14 +27,23 @@
    NCSC UK, NCSC NL/NCTV, ASD/ACSC, CISA, FBI IC3, МВФ, ВЭФ), отраслевые исследования (IBM Cost of a Data Breach, Verizon DBIR,
    ISACA, SANS, Allianz, Thales). Флагманские годовые доклады крупных компаний (например, Microsoft Digital Defense Report)
    тоже сюда — через поле `"group": "intl"` в самом отчёте.
-3. **Вендоры ИБ** (раздел «Вендоры ИБ») — CrowdStrike, Unit 42, Mandiant/Google, Microsoft, Trellix, Check Point, ESET, Sophos,
+3. **Аналитика по России** (раздел «Аналитика по России», `group` = `ru` — у вендора или в самом отчёте) — стратегическая
+   аналитика по ИБ в России, аналог «Международной аналитики»: регуляторы и госорганы (Банк России/ФинЦЕРТ — обзоры операций
+   без согласия клиентов, НКЦКИ/ГосСОПКА, ФСТЭК, МВД — статистика IT-преступлений, Роскомнадзор, Минцифры), аналитические
+   центры и консалтинг (ЦСР, Б1, «Яков и партнёры», Kept, ТеДо, ДРТ, Strategy Partners, ВШЭ, НАФИ, ВЦИОМ), отраслевые
+   ассоциации (Ассоциация ФинТех, АРПП «Отечественный софт», Ассоциация банков России), рейтинги и обзоры рынка (CNews Analytics,
+   TAdviser), а также исследования рынка ИБ, опросы руководителей и бизнеса от российских компаний (MWS Cloud, «Код Безопасности»,
+   K2, InfoWatch и др.) — у таких отчётов вендора ставим `"group": "ru"` в самом отчёте, а их отчёты об угрозах остаются
+   в «Вендорах ИБ». Сайты регуляторов из среды часто недоступны — тогда выжимка по публикациям «Ведомостей», «Коммерсанта»,
+   CNews, ComNews, Anti-Malware с честной пометкой в `source_note`.
+4. **Вендоры ИБ** (раздел «Вендоры ИБ») — CrowdStrike, Unit 42, Mandiant/Google, Microsoft, Trellix, Check Point, ESET, Sophos,
    Trend Micro, Proofpoint, Elastic, Acronis, Lumen, Forescout, Apiiro, CloudSEK, Securonix, Tenable, Qualys, GuidePoint,
    ReliaQuest, Anthropic, BI.ZONE, Солар (4RAYS), Positive Technologies (PT ESC и др., vendor `pt`), F6, Fortinet (FortiGuard Labs), ZeroFox, Cisco Talos, Rapid7, SentinelOne,
    Zscaler, Netskope, Okta, Cloudflare, Akamai, Fortra, Arctic Wolf, Huntress, Sekoia (Recorded Future не добавляем — запрещён, раздел 4).
    Список не исчерпывающий: отчёт нового вендора добавляем, если в нём есть собственные данные об угрозах.
    Рыночные оценки аналитических агентств по классам решений ИБ (Gartner Magic Quadrant, Forrester Wave, IDC MarketScape —
    SIEM, EDR/XDR, TI и т. п.) тоже добавляем в «Международную аналитику».
-4. **Научные исследования** (раздел «Научные исследования», `group` берётся из вендоров `arxiv`, `mdpi` и т. п. с
+5. **Научные исследования** (раздел «Научные исследования», `group` берётся из вендоров `arxiv`, `mdpi` и т. п. с
    `"group": "res"`) — академические статьи и препринты по безопасности ИИ-агентов, LLM, SOC/детектированию, цепочке
    поставок ПО и смежным темам: arXiv (cs.CR, cs.AI, cs.LG), ACM CCS/AISec, USENIX Security, NDSS, IEEE S&P, журналы.
    Берём работы с проверяемыми экспериментами или измерениями и практическими выводами для защиты; обзоры без новых данных
