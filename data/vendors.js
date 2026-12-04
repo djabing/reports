@@ -109,5 +109,16 @@ window.RDB_VENDORS = {
   "cccs": {"name": "Канадский центр кибербезопасности", "name_en": "Canadian Centre for Cyber Security", "domain": "cyber.gc.ca", "color": "#AF3C43", "group": "intl"},
   "island": {"name": "Island", "domain": "island.io", "color": "#1B1F3B"},
   "nokia": {"name": "Nokia", "domain": "nokia.com", "color": "#005AFF"},
+  "cbr":         { "name": "Банк России", "name_en": "Bank of Russia", "domain": "cbr.ru", "color": "#1B4B8F", "group": "ru" },
+  "csr":         { "name": "ЦСР", "name_en": "CSR (Center for Strategic Research)", "domain": "csr.ru", "color": "#0A6BA8", "group": "ru" },
+  "mvd":         { "name": "МВД России", "name_en": "Ministry of Internal Affairs of Russia", "domain": "мвд.рф", "color": "#1F3A6B", "group": "ru" },
+  "rkn":         { "name": "Роскомнадзор", "name_en": "Roskomnadzor", "domain": "rkn.gov.ru", "color": "#2D5DA8", "group": "ru" },
+  "cnews":       { "name": "CNews Analytics", "domain": "cnews.ru", "color": "#C8102E", "group": "ru" },
+  "mws":         { "name": "MWS Cloud", "domain": "mws.ru", "color": "#E30611" },
+  "infowatch":   { "name": "InfoWatch", "domain": "infowatch.ru", "color": "#E2001A" },
+  "k2":          { "name": "K2 Кибербезопасность", "name_en": "K2 Cybersecurity", "domain": "k2.tech", "color": "#5B2C8C" },
+  "securitycode":{ "name": "Код Безопасности", "name_en": "Security Code", "domain": "securitycode.ru", "color": "#0057A8" },
+  "cyberprotect":{ "name": "Киберпротект", "name_en": "Cyberprotect", "domain": "cyberprotect.ru", "color": "#00A3E0" },
+  "mailfinance": { "name": "Финансы Mail", "name_en": "Mail Finance", "domain": "finance.mail.ru", "color": "#005FF9", "group": "ru" },
   // NEW-VENDOR-ANCHOR (не удалять: сборщик вставляет новых вендоров над этой строкой)
 };
