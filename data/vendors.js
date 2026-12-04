@@ -120,5 +120,7 @@ window.RDB_VENDORS = {
   "securitycode":{ "name": "Код Безопасности", "name_en": "Security Code", "domain": "securitycode.ru", "color": "#0057A8" },
   "cyberprotect":{ "name": "Киберпротект", "name_en": "Cyberprotect", "domain": "cyberprotect.ru", "color": "#00A3E0" },
   "mailfinance": { "name": "Финансы Mail", "name_en": "Mail Finance", "domain": "finance.mail.ru", "color": "#005FF9", "group": "ru" },
+  "b1":          { "name": "Б1", "name_en": "B1", "domain": "b1.ru", "color": "#2E2E38", "group": "ru" },
+  "nafi":        { "name": "НАФИ", "name_en": "NAFI Analytical Centre", "domain": "nafi.ru", "color": "#E4002B", "group": "ru" },
   // NEW-VENDOR-ANCHOR (не удалять: сборщик вставляет новых вендоров над этой строкой)
 };

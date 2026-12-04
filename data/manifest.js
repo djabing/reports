@@ -2,8 +2,8 @@
 // Сборщик добавляет новые строки сразу под якорем и обновляет "updated" и "build".
 window.RDB_MANIFEST = {
   "updated": "2026-12-04T08:29:02+03:00",
-  "build": "2026-12-04.9",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
-  "last_run_note": "Новый раздел «Аналитика по России»: 10 исследований — ЦБ, МВД, ЦСР, Роскомнадзор, CNews Analytics, MWS Cloud, InfoWatch, K2/PT, «Код Безопасности», «Киберпротект», «Финансы Mail».",
+  "build": "2026-12-04.11",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
+  "last_run_note": "«Аналитика по России» без вендорских исследований (перенесены в «Вендоры ИБ»); +3: Б1 и Ассоциация ФинТех (защита ИИ), НАФИ (кибербезопасность МСБ, индекс цифровой грамотности).",
   "reports": [
         {"id": "2026-11-wavestone-cert-report", "url": "https://www.wavestone.com/en/insight/2026-wavestone-cert-report/", "title": "CERT-W Report 2026: Incident response in an AI-accelerated threat landscape", "added": "2026-11-25"},
     {"id": "2026-11-gao-ai-cybersecurity", "url": "https://www.gao.gov/products/gao-27-108458", "title": "AI and Cybersecurity: Technologies Can Magnify Cyberattacks and Enhance Cyber Defense", "added": "2026-11-25"},
@@ -15,6 +15,9 @@ window.RDB_MANIFEST = {
     {"id": "2026-11-infratrust-pulse-november", "url": "https://pulse.infra-trust.org/november-2026/", "title": "InfraTrust Pulse November 2026: What to Patch First", "added": "2026-11-26"},
     {"id": "2026-11-redsecurity-ai-crime-services", "url": "https://redsecurity.ru/news/kazhdoe-trete-obyavlenie-ob-ii-na-tenevykh-forumakh-predlagaet-gotovyy-servis-dlya-kiberprestupnikov", "title": "RED Security: Каждое третье объявление об ИИ на теневых форумах предлагает готовый сервис для киберпреступников", "added": "2026-11-28"},
     // NEW-REPORT-ANCHOR (не удалять: сборщик вставляет новые записи под этой строкой)
+    { "id": "2026-09-b1-ai-security-survey", "url": "https://b1.ru/analytics/b1-ai-security-survey-september-2026/", "title": "Искусственный интеллект под защитой: рождение рынка защиты ИИ", "added": "2026-12-04" },
+    { "id": "2026-11-nafi-smb-cybersecurity-survey", "url": "https://safe.cnews.ru/news/line/2026-11-05_dve_treti_kompanij_malogo", "title": "Кибербезопасность малого и среднего бизнеса", "added": "2026-12-04" },
+    { "id": "2026-03-nafi-digital-literacy-index-2025", "url": "https://www.cnews.ru/news/top/2026-03-02_rossiyane_sdayut_pozitsiipo", "title": "Индекс цифровой грамотности россиян — 2025", "added": "2026-12-04" },
     { "id": "2026-11-cbr-obds-q3-2026", "url": "https://www.cbr.ru/analytics/ib/", "title": "Обзор отчётности об инцидентах информационной безопасности при переводе денежных средств, III квартал 2026", "added": "2026-12-04" },
     { "id": "2026-06-csr-ib-market-2026-2031", "url": "https://www.csr.ru/ru/news/tssr-rossiyskiy-rynok-kiberbezopasnosti-prevysil-364-mlrd-rubley-i-k-2031-godu-mozhet-preodolet-otmetku-v-1-trillion/", "title": "Рынок ИБ в России. Текущее состояние и перспективы развития до 2031 года", "added": "2026-12-04" },
     { "id": "2026-11-mws-ib-market-forecast-2026", "url": "https://www.kommersant.ru/doc/9081274", "title": "Прогноз рынка информационной безопасности России на 2026 год", "added": "2026-12-04" },

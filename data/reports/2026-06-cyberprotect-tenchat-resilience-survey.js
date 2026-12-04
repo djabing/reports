@@ -12,7 +12,6 @@ RDB.add({
   "lang": "ru",
   "importance": 1,
   "tier": "analytics",
-  "group": "ru",
   "tags": [
     "опрос",
     "киберустойчивость",
