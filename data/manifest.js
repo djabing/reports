@@ -1,9 +1,9 @@
 // Реестр отчётов. Каждая строка = файл data/reports/<id>.js.
 // Сборщик добавляет новые строки сразу под якорем и обновляет "updated" и "build".
 window.RDB_MANIFEST = {
-  "updated": "2026-12-03T08:45:54+03:00",
-  "build": "2026-12-03.2",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
-  "last_run_note": "Проверены первоисточники: DevGating — исправлено число пакетов (8 всего, 4 волны), добавлена ссылка Island и ограничения; Neural Override — уточнены степень реализации функций и отсутствие подтверждённых SCADA-атак. Дубли не добавлялись.",
+  "updated": "2026-12-04T09:30:00+03:00",
+  "build": "2026-12-04.1",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
+  "last_run_note": "Добавлено 11: Kaspersky GReAT (EAGERBEE/PhantomNet и HelloNet), Sophos State of Ransomware in Enterprise 2026, Nokia Threat Intelligence Report 2026, прогнозы Group-IB на 2027, F6 (атаки на бухгалтеров, Hive0117), Solar WAF (добывающая отрасль), 5 работ arXiv (причины инцидентов в отчётах DFIR, следы вредоносных MCP-серверов, VishingArena, имена санитайзеров в LLM-триаже SAST, качество датасетов вредоносных npm).",
   "reports": [
         {"id": "2026-11-wavestone-cert-report", "url": "https://www.wavestone.com/en/insight/2026-wavestone-cert-report/", "title": "CERT-W Report 2026: Incident response in an AI-accelerated threat landscape", "added": "2026-11-25"},
     {"id": "2026-11-gao-ai-cybersecurity", "url": "https://www.gao.gov/products/gao-27-108458", "title": "AI and Cybersecurity: Technologies Can Magnify Cyberattacks and Enhance Cyber Defense", "added": "2026-11-25"},
@@ -15,6 +15,17 @@ window.RDB_MANIFEST = {
     {"id": "2026-11-infratrust-pulse-november", "url": "https://pulse.infra-trust.org/november-2026/", "title": "InfraTrust Pulse November 2026: What to Patch First", "added": "2026-11-26"},
     {"id": "2026-11-redsecurity-ai-crime-services", "url": "https://redsecurity.ru/news/kazhdoe-trete-obyavlenie-ob-ii-na-tenevykh-forumakh-predlagaet-gotovyy-servis-dlya-kiberprestupnikov", "title": "RED Security: Каждое третье объявление об ИИ на теневых форумах предлагает готовый сервис для киберпреступников", "added": "2026-11-28"},
     // NEW-REPORT-ANCHOR (не удалять: сборщик вставляет новые записи под этой строкой)
+    { "id": "2026-12-kaspersky-eagerbee-phantomnet-hellonet", "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/", "title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia", "added": "2026-12-04" },
+    { "id": "2026-12-sophos-state-of-ransomware-enterprise-2026", "url": "https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-enterprise-2026", "title": "The State of Ransomware in Enterprise 2026", "added": "2026-12-04" },
+    { "id": "2026-12-nokia-threat-intelligence-report-2026", "url": "https://www.nokia.com/newsroom/nokia-study-finds-ai-agents-now-instigating-network-attacks-as-threats-broaden/", "title": "Nokia Threat Intelligence Report 2026", "added": "2026-12-04" },
+    { "id": "2026-12-groupib-predictions-2027", "url": "https://www.group-ib.com/blog/cybersecurity-predictions-2027/", "title": "2027 Cybersecurity Predictions By Dmitry Volkov, CEO of Group-IB", "added": "2026-12-04" },
+    { "id": "2026-12-f6-hive0117-accountants", "url": "https://www.f6.ru/media-center/press-releases/hive0117-evolution/", "title": "Сезон охоты: киберпреступники еженедельно похищают через атаки на бухгалтеров 80–100 млн рублей", "added": "2026-12-04" },
+    { "id": "2026-12-solar-waf-mining-web-attacks", "url": "https://rt-solar.ru/events/news/7357/", "title": "Solar WAF: добывающую отрасль РФ накрыло веб-атаками с целью шантажа и шпионажа", "added": "2026-12-04" },
+    { "id": "2026-12-arxiv-dfir-incident-causes", "url": "https://arxiv.org/abs/2612.00774", "title": "Beg to DFIR: How Little We Know About the Causes of Security Incidents", "added": "2026-12-04" },
+    { "id": "2026-11-arxiv-mcp-forensic-visibility", "url": "https://arxiv.org/abs/2612.02513", "title": "Forensic Visibility of Malicious Model Context Protocol (MCP) Servers: An Empirical Study Across Agent and Kernel Trust Boundaries", "added": "2026-12-04" },
+    { "id": "2026-12-arxiv-vishingarena-agent-roles", "url": "https://arxiv.org/abs/2612.01196", "title": "VishingArena: Evaluating Role-Dependent Safety of AI Agents under Social-Engineering Attacks", "added": "2026-12-04" },
+    { "id": "2026-11-arxiv-sast-triage-sanitizer-names", "url": "https://arxiv.org/abs/2612.00086", "title": "What the Model Cannot See: Name-Based Trust Lets Unverifiable Sanitizers Silence True Alerts in LLM-Based Static-Analysis Triage", "added": "2026-12-04" },
+    { "id": "2026-12-arxiv-npm-malware-datasets", "url": "https://arxiv.org/abs/2612.00737", "title": "A Closer Look at the Quality of NPM Dataset for Malicious Code Detection", "added": "2026-12-04" },
     {"id": "2026-12-kaspersky-vantacore-ransomware", "url": "https://securelist.ru/tr/vantacore/117830/", "title": "ВTHORой акт: технический анализ инструментария VantaCore", "added": "2026-12-03"},
     {"id": "2026-12-unit42-neural-override-rat", "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/", "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems", "added": "2026-12-03"},
     {"id": "2026-12-unit42-cryptographic-threat-horizon", "url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/", "title": "Perspectives on the Cryptographic Threat Horizon", "added": "2026-12-03"},

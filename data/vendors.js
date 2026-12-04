@@ -108,5 +108,6 @@ window.RDB_VENDORS = {
   "aisi": {"name": "AI Security Institute (Великобритания)", "name_en": "AI Security Institute (UK)", "domain": "aisi.gov.uk", "color": "#1D3C6E", "group": "intl"},
   "cccs": {"name": "Канадский центр кибербезопасности", "name_en": "Canadian Centre for Cyber Security", "domain": "cyber.gc.ca", "color": "#AF3C43", "group": "intl"},
   "island": {"name": "Island", "domain": "island.io", "color": "#1B1F3B"},
+  "nokia": {"name": "Nokia", "domain": "nokia.com", "color": "#005AFF"},
   // NEW-VENDOR-ANCHOR (не удалять: сборщик вставляет новых вендоров над этой строкой)
 };
