@@ -124,5 +124,11 @@ window.RDB_VENDORS = {
   "nafi":        { "name": "НАФИ", "name_en": "NAFI Analytical Centre", "domain": "nafi.ru", "color": "#E4002B", "group": "ru" },
   "fstec":       { "name": "ФСТЭК России", "name_en": "FSTEC of Russia", "domain": "fstec.ru", "color": "#1C3F7A", "group": "ru" },
   "wciom":       { "name": "ВЦИОМ", "name_en": "VCIOM", "domain": "wciom.ru", "color": "#C8102E", "group": "ru" },
+  "cisa": { "name": "CISA", "domain": "cisa.gov", "color": "#005288", "group": "intl" },
+  "kept":     { "name": "Kept", "domain": "kept.ru", "color": "#1E4D2B", "group": "ru" },
+  "alfabank": { "name": "Альфа-Банк", "name_en": "Alfa-Bank", "domain": "alfabank.ru", "color": "#EF3124", "group": "ru" },
+  "kiberdom": { "name": "Кибердом", "name_en": "Cyberdom", "domain": "cyberdom.moscow", "color": "#2B2D7C", "group": "ru" },
+  "huntress": { "name": "Huntress", "domain": "huntress.com", "color": "#FF5F00" },
+  "curator": { "name": "CURATOR", "domain": "curator.pro", "color": "#E4002B" },
   // NEW-VENDOR-ANCHOR (не удалять: сборщик вставляет новых вендоров над этой строкой)
 };
