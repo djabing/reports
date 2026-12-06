@@ -130,5 +130,9 @@ window.RDB_VENDORS = {
   "kiberdom": { "name": "Кибердом", "name_en": "Cyberdom", "domain": "cyberdom.moscow", "color": "#2B2D7C", "group": "ru" },
   "huntress": { "name": "Huntress", "domain": "huntress.com", "color": "#FF5F00" },
   "curator": { "name": "CURATOR", "domain": "curator.pro", "color": "#E4002B" },
+  "naic": {"name":"NAIC","domain":"naic.org","color":"#00467F","group":"intl"},
+  "arpp": {"name":"АРПП «Отечественный софт»","name_en":"ARPP Domestic Software","domain":"arppsoft.ru","color":"#1D4F91","group":"ru"},
+  "perplexity": {"name":"Perplexity","domain":"perplexity.ai","color":"#20808D"},
+  "wiz": {"name":"Wiz","domain":"wiz.io","color":"#0254EC"},
   // NEW-VENDOR-ANCHOR (не удалять: сборщик вставляет новых вендоров над этой строкой)
 };
