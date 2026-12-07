@@ -134,5 +134,8 @@ window.RDB_VENDORS = {
   "arpp": {"name":"АРПП «Отечественный софт»","name_en":"ARPP Domestic Software","domain":"arppsoft.ru","color":"#1D4F91","group":"ru"},
   "perplexity": {"name":"Perplexity","domain":"perplexity.ai","color":"#20808D"},
   "wiz": {"name":"Wiz","domain":"wiz.io","color":"#0254EC"},
+  "idc": {"name":"IDC","domain":"idc.com","color":"#1C4E80","group":"intl"},
+  "moodys": {"name":"Moody's","domain":"moodys.com","color":"#0033A0","group":"intl"},
+  "fatf": {"name":"FATF (ФАТФ)","name_en":"FATF","domain":"fatf-gafi.org","color":"#1D5B8F","group":"intl"},
   // NEW-VENDOR-ANCHOR (не удалять: сборщик вставляет новых вендоров над этой строкой)
 };
