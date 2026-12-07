@@ -137,5 +137,8 @@ window.RDB_VENDORS = {
   "idc": {"name":"IDC","domain":"idc.com","color":"#1C4E80","group":"intl"},
   "moodys": {"name":"Moody's","domain":"moodys.com","color":"#0033A0","group":"intl"},
   "fatf": {"name":"FATF (ФАТФ)","name_en":"FATF","domain":"fatf-gafi.org","color":"#1D5B8F","group":"intl"},
+  "zscaler": {"name":"Zscaler ThreatLabz","domain":"zscaler.com","color":"#0076BE"},
+  "kela": {"name":"KELA","domain":"kelacyber.com","color":"#1E2A5A"},
+  "sekoia": {"name":"Sekoia","domain":"sekoia.io","color":"#5A3FD9"},
   // NEW-VENDOR-ANCHOR (не удалять: сборщик вставляет новых вендоров над этой строкой)
 };

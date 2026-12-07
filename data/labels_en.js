@@ -2,6 +2,7 @@
 // Ключ — метка как она записана в отчёте, значение — перевод. Метки без перевода показываются как есть.
 // Сборщик дописывает сюда переводы новых русских меток (см. COLLECTOR.md).
 window.RDB_LABELS_EN = {
+  "Панама": "Panama", "Перу": "Peru", "Чехия": "Czechia", "Болгария": "Bulgaria", "пограничные устройства": "edge devices", "утечка чатов": "chat leak", "атаки типа watering hole": "watering hole attacks", "закрепление": "persistence",
   "облачная безопасность": "cloud security", "мисконфигурации": "misconfigurations", "скам-центры": "scam compounds", "отмывание денег": "money laundering", "торговля людьми": "human trafficking", "Мьянма": "Myanmar",
   "отравление памяти": "memory poisoning",
   "ложные срабатывания": "false positives", "вредоносные скиллы": "malicious skills", "вредоносные вложения": "malicious attachments", "запароленные архивы": "password-protected archives",
