@@ -2,6 +2,7 @@
 // Ключ — метка как она записана в отчёте, значение — перевод. Метки без перевода показываются как есть.
 // Сборщик дописывает сюда переводы новых русских меток (см. COLLECTOR.md).
 window.RDB_LABELS_EN = {
+  "привилегированный доступ": "privileged access", "финтех": "fintech", "криптография": "cryptography", "прошивки": "firmware", "мошеннические сайты": "fraudulent websites", "поддельные документы": "fake documents", "кадровый дефицит": "staff shortage", "захват устройства": "device takeover", "смишинг": "smishing", "отраслевой обзор": "industry report", "память агентов": "agent memory", "утечка данных": "data leakage", "системный промпт": "system prompt", "побочные каналы": "side channels", "стандарты безопасности": "security standards", "Производители устройств": "Device manufacturers", "сигнатуры": "signatures", "машинное обучение": "machine learning", "классификация ВПО": "malware classification", "мультимодальные модели": "multimodal models", "обход детектирования": "detection evasion", "галлюцинации": "hallucinations",
   "Панама": "Panama", "Перу": "Peru", "Чехия": "Czechia", "Болгария": "Bulgaria", "пограничные устройства": "edge devices", "утечка чатов": "chat leak", "атаки типа watering hole": "watering hole attacks", "закрепление": "persistence",
   "облачная безопасность": "cloud security", "мисконфигурации": "misconfigurations", "скам-центры": "scam compounds", "отмывание денег": "money laundering", "торговля людьми": "human trafficking", "Мьянма": "Myanmar",
   "отравление памяти": "memory poisoning",

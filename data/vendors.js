@@ -141,5 +141,10 @@ window.RDB_VENDORS = {
   "kela": {"name":"KELA","domain":"kelacyber.com","color":"#1E2A5A"},
   "sekoia": {"name":"Sekoia","domain":"sekoia.io","color":"#5A3FD9"},
   "n4a": {"name":"N4A Analytics","domain":"n4a.ru","color":"#1F4E79","group":"ru"},
+  "certin": {"name":"CERT-In (Индия)","name_en":"CERT-In (India)","domain":"cert-in.org.in","color":"#1F4E79","group":"intl"},
+  "nsa": {"name":"АНБ США (NSA)","name_en":"NSA (US)","domain":"nsa.gov","color":"#0D2240","group":"intl"},
+  "hiscox": {"name":"Hiscox","domain":"hiscoxgroup.com","color":"#C8102E","group":"intl"},
+  "kyndryl": {"name":"Kyndryl","domain":"kyndryl.com","color":"#FF462D","group":"intl"},
+  "netskope": {"name":"Netskope","domain":"netskope.com","color":"#1E4FD8"},
   // NEW-VENDOR-ANCHOR (не удалять: сборщик вставляет новых вендоров над этой строкой)
 };
