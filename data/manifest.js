@@ -1,9 +1,9 @@
 // Реестр отчётов. Каждая строка = файл data/reports/<id>.js.
 // Сборщик добавляет новые строки сразу под якорем и обновляет "updated" и "build".
 window.RDB_MANIFEST = {
-  "updated": "2026-12-08T10:30:00+03:00",
-  "build": "2026-12-08.1",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
-  "last_run_note": "Ежедневное обновление 2026-12-08: +25 отчётов — Kaspersky 1 (тренды кибербезопасности бизнеса 2027), международная аналитика 5 (NSA — срочные шаги к постквантовой криптографии, CERT-In о Crafty Falcon, Kyndryl Readiness Report, Gartner MQ PAM, Hiscox Cyber Readiness 2026), Россия 2 (БДУ ФСТЭК за сентябрь и октябрь), вендоры ИБ 10 (CrowdStrike, Huntress, F6, Солар, Sophos, Microsoft, Group-IB ×2, Netskope ×2), научные 7.",
+  "updated": "2026-12-08T08:40:30+03:00",
+  "build": "2026-12-08.2",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
+  "last_run_note": "Проверены четыре публикации от 7 декабря: Kaspersky, CrowdStrike, Netskope и Solar AURA; уточнены выборки, даты наблюдений и ограничения RU/EN. Дубли не добавлялись. Ежедневное обновление 2026-12-08: +25 отчётов — Kaspersky 1 (тренды кибербезопасности бизнеса 2027), международная аналитика 5 (NSA — срочные шаги к постквантовой криптографии, CERT-In о Crafty Falcon, Kyndryl Readiness Report, Gartner MQ PAM, Hiscox Cyber Readiness 2026), Россия 2 (БДУ ФСТЭК за сентябрь и октябрь), вендоры ИБ 10 (CrowdStrike, Huntress, F6, Солар, Sophos, Microsoft, Group-IB ×2, Netskope ×2), научные 7.",
   "reports": [
         {"id": "2026-11-wavestone-cert-report", "url": "https://www.wavestone.com/en/insight/2026-wavestone-cert-report/", "title": "CERT-W Report 2026: Incident response in an AI-accelerated threat landscape", "added": "2026-11-25"},
     {"id": "2026-11-gao-ai-cybersecurity", "url": "https://www.gao.gov/products/gao-27-108458", "title": "AI and Cybersecurity: Technologies Can Magnify Cyberattacks and Enhance Cyber Defense", "added": "2026-11-25"},

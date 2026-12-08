@@ -65,8 +65,8 @@ RDB.add({
     "Проверять актуальность найденных паролей и блокировать или сбрасывать доступ при подтверждённой угрозе, начиная с привилегированных учёток.",
     "Автоматизировать передачу сведений о скомпрометированных учётках командам, управляющим доступом на всех площадках холдинга."
   ],
-  "why_it_matters": "Утёкшие пароли остаются самым дешёвым входом в промышленные сети, а распределённое управление доступом в холдингах замедляет реакцию.",
-  "source_note": "Пресс-релиз ГК «Солар» по данным Solar AURA, 07.12.2026. Период, за который собраны утечки, не указан; данные 4RAYS приведены компанией для контекста.",
+  "why_it_matters": "Мониторинг утёкших учётных данных полезно связывать с проверкой их актуальности и контролируемым отзывом доступа. Для промышленных холдингов важны передача сигналов между командами площадок и сохранение непрерывности процессов при реагировании.",
+  "source_note": "Пресс-релиз ГК «Солар» по данным Solar AURA, 07.12.2026. Период, за который собраны утечки, не указан; данные 4RAYS приведены компанией для контекста. Выборка — десять крупных российских промышленных и энергетических компаний, а не вся промышленность. 48% относится к изученным корпоративным логинам, не к доле всех утечек или предприятий. 4514 записей не равны числу уникальных пользователей; актуальность паролей и успешная эксплуатация не подтверждены. Показатели 40% и 35% относятся к отдельным, более ранним массивам 4RAYS. Отдельный полный PDF не найден.",
   "en": {
     "title": "Solar: almost every second leak in industry contains logins and passwords",
     "tldr": "Solar AURA, the external digital threat monitoring centre, examined leaks tied to 10 large Russian industrial and energy companies and found 4,514 records with corporate logins and passwords; for 48% of the logins the password was in plaintext. Compromised accounts remain one of the main ways into industrial organisations.",
@@ -101,7 +101,7 @@ RDB.add({
       "Verify whether leaked passwords are still valid and block or reset access where the threat is confirmed, starting with privileged accounts.",
       "Automate handoff of compromised-account data to the teams managing access at every site of the holding."
     ],
-    "why_it_matters": "Leaked passwords remain the cheapest way into industrial networks, and distributed access management in holdings slows the response.",
-    "source_note": "Solar Group press release based on Solar AURA data, 7 December 2026. The period covered by the leaks is not stated; 4RAYS figures are cited by the company for context."
+    "why_it_matters": "Leaked-credential monitoring should connect to validity checks and controlled access revocation. Industrial groups need clear handoffs between site teams and continuity safeguards during response.",
+    "source_note": "Solar Group press release based on Solar AURA data, 7 December 2026. The period covered by the leaks is not stated; 4RAYS figures are cited by the company for context. The sample covers ten large Russian industrial and energy companies, not the entire sector. The 48% figure refers to studied corporate logins, not all leaks or companies. The 4,514 records are not a count of unique users; password validity and successful exploitation are not confirmed. The 40% and 35% figures describe separate earlier 4RAYS datasets. No separate full PDF was found."
   }
 });
