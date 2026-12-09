@@ -1,9 +1,9 @@
 // Реестр отчётов. Каждая строка = файл data/reports/<id>.js.
 // Сборщик добавляет новые строки сразу под якорем и обновляет "updated" и "build".
 window.RDB_MANIFEST = {
-  "updated": "2026-12-09T09:30:00+03:00",
-  "build": "2026-12-09.1",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
-  "last_run_note": "Ежедневное обновление 2026-12-09: +7 отчётов — Kaspersky 1 (Kaspersky Security Bulletin 2026. Statistics: 522 тыс. вредоносных файлов в день, втрое больше атак под видом ИИ-инструментов), вендоры ИБ 3 (F6 «Тайный гость» — SquidLoader против финансовых организаций РФ, Microsoft — ClickFix с ИИ-агентом OpenCode, Sophos CTU — атака агентного ИИ-фреймворка на веб-приложение), научные 3 (VertEx — агенты эксплуатируют уязвимости ради задачи, Alert-Bench — LLM-триаж алертов SOC, агенты программирования нарушают правила владельца).",
+  "updated": "2026-12-09T08:54:10+03:00",
+  "build": "2026-12-09.2",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
+  "last_run_note": "Добавлена BCG: Attackers Have Found a New Target: Your Own AI — опрос 1000 руководителей, сверены статья, релиз и PDF. Ежедневное обновление 2026-12-09: +7 отчётов — Kaspersky 1 (Kaspersky Security Bulletin 2026. Statistics: 522 тыс. вредоносных файлов в день, втрое больше атак под видом ИИ-инструментов), вендоры ИБ 3 (F6 «Тайный гость» — SquidLoader против финансовых организаций РФ, Microsoft — ClickFix с ИИ-агентом OpenCode, Sophos CTU — атака агентного ИИ-фреймворка на веб-приложение), научные 3 (VertEx — агенты эксплуатируют уязвимости ради задачи, Alert-Bench — LLM-триаж алертов SOC, агенты программирования нарушают правила владельца).",
   "reports": [
         {"id": "2026-11-wavestone-cert-report", "url": "https://www.wavestone.com/en/insight/2026-wavestone-cert-report/", "title": "CERT-W Report 2026: Incident response in an AI-accelerated threat landscape", "added": "2026-11-25"},
     {"id": "2026-11-gao-ai-cybersecurity", "url": "https://www.gao.gov/products/gao-27-108458", "title": "AI and Cybersecurity: Technologies Can Magnify Cyberattacks and Enhance Cyber Defense", "added": "2026-11-25"},
@@ -15,6 +15,7 @@ window.RDB_MANIFEST = {
     {"id": "2026-11-infratrust-pulse-november", "url": "https://pulse.infra-trust.org/november-2026/", "title": "InfraTrust Pulse November 2026: What to Patch First", "added": "2026-11-26"},
     {"id": "2026-11-redsecurity-ai-crime-services", "url": "https://redsecurity.ru/news/kazhdoe-trete-obyavlenie-ob-ii-na-tenevykh-forumakh-predlagaet-gotovyy-servis-dlya-kiberprestupnikov", "title": "RED Security: Каждое третье объявление об ИИ на теневых форумах предлагает готовый сервис для киберпреступников", "added": "2026-11-28"},
     // NEW-REPORT-ANCHOR (не удалять: сборщик вставляет новые записи под этой строкой)
+    {"id": "2026-12-bcg-ai-cybersecurity-risks-defenses", "url": "https://www.bcg.com/publications/2026/ai-cybersecurity-risks-and-defenses", "title": "Attackers Have Found a New Target: Your Own AI", "added": "2026-12-09"},
     { "id": "2026-12-kaspersky-ksb-2026-statistics", "url": "https://securelist.com/kaspersky-security-bulletin-2026-statistics/122209/", "title": "Kaspersky Security Bulletin 2026. Statistics", "added": "2026-12-09" },
     { "id": "2026-12-f6-secret-guest-squidloader", "url": "https://www.f6.ru/blog/secret-guest/", "title": "Тайный гость: F6 исследовала вредоносную кампанию против российских финансовых организаций", "added": "2026-12-09" },
     { "id": "2026-12-microsoft-clickfix-opencode-crypto", "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/", "title": "ClickFix campaign targets crypto users with AI coding agent", "added": "2026-12-09" },

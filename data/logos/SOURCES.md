@@ -33,3 +33,5 @@
 
 - hiscox: favicon-сервис gstatic, 128×128 (запасной вариант).
 - certin, nsa, kyndryl, netskope: favicon-сервис отдал только 16–48 px — логотипы не добавлены, интерфейс показывает инициалы.
+
+- 2026-12-09: `bcg.png` — официальный векторный знак `#bcg-logo` из HTML https://www.bcg.com/publications/2026/ai-cybersecurity-risks-and-defenses ; отрисован на белом холсте 512×512 без увеличения растровой favicon.
