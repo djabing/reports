@@ -147,5 +147,6 @@ window.RDB_VENDORS = {
   "kyndryl": {"name":"Kyndryl","domain":"kyndryl.com","color":"#FF462D","group":"intl"},
   "netskope": {"name":"Netskope","domain":"netskope.com","color":"#1E4FD8"},
   "bcg": {"name":"Boston Consulting Group (BCG)","domain":"bcg.com","color":"#144622","group":"intl"},
+  "iru": {"name":"Iru","domain":"iru.com","color":"#0C0C29"},
   // NEW-VENDOR-ANCHOR (не удалять: сборщик вставляет новых вендоров над этой строкой)
 };
