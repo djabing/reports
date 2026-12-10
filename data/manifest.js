@@ -1,9 +1,9 @@
 // Реестр отчётов. Каждая строка = файл data/reports/<id>.js.
 // Сборщик добавляет новые строки сразу под якорем и обновляет "updated" и "build".
 window.RDB_MANIFEST = {
-  "updated": "2026-12-09T08:54:10+03:00",
-  "build": "2026-12-09.2",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
-  "last_run_note": "Добавлена BCG: Attackers Have Found a New Target: Your Own AI — опрос 1000 руководителей, сверены статья, релиз и PDF. Ежедневное обновление 2026-12-09: +7 отчётов — Kaspersky 1 (Kaspersky Security Bulletin 2026. Statistics: 522 тыс. вредоносных файлов в день, втрое больше атак под видом ИИ-инструментов), вендоры ИБ 3 (F6 «Тайный гость» — SquidLoader против финансовых организаций РФ, Microsoft — ClickFix с ИИ-агентом OpenCode, Sophos CTU — атака агентного ИИ-фреймворка на веб-приложение), научные 3 (VertEx — агенты эксплуатируют уязвимости ради задачи, Alert-Bench — LLM-триаж алертов SOC, агенты программирования нарушают правила владельца).",
+  "updated": "2026-12-10T09:30:00+03:00",
+  "build": "2026-12-10.1",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
+  "last_run_note": "Ежедневное обновление 2026-12-10: +8 отчётов — вендоры ИБ 6 (Unit 42 — NemesIIS CVE-2026-142748 в IIS/ASP.NET эксплуатируется через часы после патча; F6 — атаки через NemesIIS на две российские компании; Check Point — шпионская группировка Caspian Raven против энергетики и оборонки Каспийского региона; BI.ZONE — атаки с ИИ-агентами доходят до кражи данных за 1–3 дня; Iru — квартальный отчёт об угрозах: ARTEX, 45 тыс. CVE за квартал, macOS; Unit 42 — агентный ИИ и угрозы здравоохранению), научные 2 (Horizon3.ai — смещения выбора уязвимостей у LLM-агентов атаки как поверхность для обмана; Check Point — бенчмарк Eggshell для автоматических промпт-инъекций).",
   "reports": [
         {"id": "2026-11-wavestone-cert-report", "url": "https://www.wavestone.com/en/insight/2026-wavestone-cert-report/", "title": "CERT-W Report 2026: Incident response in an AI-accelerated threat landscape", "added": "2026-11-25"},
     {"id": "2026-11-gao-ai-cybersecurity", "url": "https://www.gao.gov/products/gao-27-108458", "title": "AI and Cybersecurity: Technologies Can Magnify Cyberattacks and Enhance Cyber Defense", "added": "2026-11-25"},
@@ -15,6 +15,14 @@ window.RDB_MANIFEST = {
     {"id": "2026-11-infratrust-pulse-november", "url": "https://pulse.infra-trust.org/november-2026/", "title": "InfraTrust Pulse November 2026: What to Patch First", "added": "2026-11-26"},
     {"id": "2026-11-redsecurity-ai-crime-services", "url": "https://redsecurity.ru/news/kazhdoe-trete-obyavlenie-ob-ii-na-tenevykh-forumakh-predlagaet-gotovyy-servis-dlya-kiberprestupnikov", "title": "RED Security: Каждое третье объявление об ИИ на теневых форумах предлагает готовый сервис для киберпреступников", "added": "2026-11-28"},
     // NEW-REPORT-ANCHOR (не удалять: сборщик вставляет новые записи под этой строкой)
+    {"id": "2026-12-unit42-nemesiis-cve-2026-142748", "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/", "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited", "added": "2026-12-10"},
+    {"id": "2026-12-f6-nemesiis-attacks-russia", "url": "https://www.cnews.ru/news/line/2026-12-10_f6_zafiksiroval_ekspluatatsiyu", "title": "F6 зафиксировал эксплуатацию критической уязвимости NemesIIS в Microsoft IIS и ASP.NET в атаках на российские компании", "added": "2026-12-10"},
+    {"id": "2026-12-checkpoint-caspian-raven", "url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/", "title": "Caspian Raven Targets Energy and Defense Across the Caucasus", "added": "2026-12-10"},
+    {"id": "2026-12-unit42-agentic-ai-healthcare", "url": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/", "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape", "added": "2026-12-10"},
+    {"id": "2026-12-bizone-ai-agent-attacks-2026", "url": "https://bi.zone/news/v-2026-godu-kiberataki-s-ii-agentami-zavershalis-krazhey-dannykh-za-neskolko-dney/", "title": "В 2026 году кибератаки с ИИ-агентами завершались кражей данных за несколько дней", "added": "2026-12-10"},
+    {"id": "2026-12-iru-quarterly-threat-report", "url": "https://www.iru.com/blog/quarterly-threat-report-december-2026", "title": "Iru Quarterly Threat Report: ARTEX and AI frameworks", "added": "2026-12-10"},
+    {"id": "2026-12-arxiv-llm-attack-agents-selection-bias", "url": "https://arxiv.org/abs/2612.12039", "title": "Selection Biases in LLM Attack Agents: Vulnerabilities as Deception Surfaces", "added": "2026-12-10"},
+    {"id": "2026-12-arxiv-eggshell-automated-prompt-injection", "url": "https://arxiv.org/abs/2612.09713", "title": "Eggshell: Benchmarking Automated Attacks on AI Agents with Threat Snapshots", "added": "2026-12-10"},
     {"id": "2026-12-bcg-ai-cybersecurity-risks-defenses", "url": "https://www.bcg.com/publications/2026/ai-cybersecurity-risks-and-defenses", "title": "Attackers Have Found a New Target: Your Own AI", "added": "2026-12-09"},
     { "id": "2026-12-kaspersky-ksb-2026-statistics", "url": "https://securelist.com/kaspersky-security-bulletin-2026-statistics/122209/", "title": "Kaspersky Security Bulletin 2026. Statistics", "added": "2026-12-09" },
     { "id": "2026-12-f6-secret-guest-squidloader", "url": "https://www.f6.ru/blog/secret-guest/", "title": "Тайный гость: F6 исследовала вредоносную кампанию против российских финансовых организаций", "added": "2026-12-09" },
