@@ -37,3 +37,5 @@
 - 2026-12-09: `bcg.png` — официальный векторный знак `#bcg-logo` из HTML https://www.bcg.com/publications/2026/ai-cybersecurity-risks-and-defenses ; отрисован на белом холсте 512×512 без увеличения растровой favicon.
 
 - 2026-12-10: `iru.png` — официальный SVG-знак https://www.iru.com/hubfs/assets/favicons/favicon.svg ; отрисован в 512×512 через Chromium без увеличения растровой favicon.
+
+- 2026-12-10: `isc2.png` — официальный SVG https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/logos/logo.svg?iar=0 ; холст 512×512. Для Hack The Box и IST качественный официальный знак из доступных материалов не получен (HTTP 403); используется предусмотренный интерфейсом резервный вариант, favicon не растягивалась.

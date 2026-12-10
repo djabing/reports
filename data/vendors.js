@@ -148,5 +148,8 @@ window.RDB_VENDORS = {
   "netskope": {"name":"Netskope","domain":"netskope.com","color":"#1E4FD8"},
   "bcg": {"name":"Boston Consulting Group (BCG)","domain":"bcg.com","color":"#144622","group":"intl"},
   "iru": {"name":"Iru","domain":"iru.com","color":"#0C0C29"},
+  "isc2": {"name":"ISC2","domain":"isc2.org","color":"#006450","group":"intl"},
+  "hackthebox": {"name":"Hack The Box","domain":"hackthebox.com","color":"#6A9500"},
+  "ist": {"name":"Institute for Security and Technology","domain":"securityandtechnology.org","color":"#26475C","group":"intl"},
   // NEW-VENDOR-ANCHOR (не удалять: сборщик вставляет новых вендоров над этой строкой)
 };
