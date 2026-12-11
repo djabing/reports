@@ -2,6 +2,7 @@
 // Ключ — метка как она записана в отчёте, значение — перевод. Метки без перевода показываются как есть.
 // Сборщик дописывает сюда переводы новых русских меток (см. COLLECTOR.md).
 window.RDB_LABELS_EN = {
+  "учётные записи": "user accounts",
   "Букмекеры": "Betting operators",
   "избыточные привилегии": "excessive privileges", "высокопроизводительные вычисления": "high-performance computing", "скрытые исправления": "silent fixes", "скрытый удалённый доступ": "hidden remote access", "криптокошельки": "crypto wallets", "подмена буфера обмена": "clipboard hijacking", "коммерческое шпионское ПО": "commercial spyware", "Таиланд": "Thailand",
   "исследования ИБ": "security research", "промышленная безопасность": "industrial security",

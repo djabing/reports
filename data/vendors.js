@@ -156,5 +156,6 @@ window.RDB_VENDORS = {
   "orangecyberdefense": {"name":"Orange Cyberdefense","domain":"orangecyberdefense.com","color":"#FF7900"},
   "itrc": {"name":"Identity Theft Resource Center (ITRC)","domain":"idtheftcenter.org","color":"#00539B","group":"intl"},
   "ians": {"name":"IANS Research","domain":"iansresearch.com","color":"#0B2D4F","group":"intl"},
+  "capgemini": { "name": "Capgemini Research Institute", "domain": "capgemini.com", "color": "#0070AD", "group": "intl" },
   // NEW-VENDOR-ANCHOR (не удалять: сборщик вставляет новых вендоров над этой строкой)
 };

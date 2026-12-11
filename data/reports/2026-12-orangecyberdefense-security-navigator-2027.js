@@ -33,7 +33,7 @@ RDB.add({
     { "value": "7515", "label": "жертв вымогателей на сайтах утечек за январь–сентябрь 2026 года" },
     { "value": "50% → <21%", "label": "доля жертв, плативших выкуп в переговорах (2025 → 2026)" },
     { "value": "+96%", "label": "рост числа жертв в Европе (898 → 1762)" },
-    { "value": "1 → 18", "label": "атак, делегированных ИИ (9 месяцев 2025 → 2026)" }
+    { "value": "1 → 18", "label": "атак, делегированных ИИ (весь 2025 → январь–сентябрь 2026)" }
   ],
   "recommendations": [
     "Закрывать основные точки входа — открытые приложения, украденные учётные данные и скомпрометированные аккаунты: по данным отчёта, через них идут и атаки с ИИ.",
@@ -58,7 +58,7 @@ RDB.add({
       { "value": "7,515", "label": "extortion victims on leak sites, January-September 2026" },
       { "value": "50% -> <21%", "label": "share of victims paying during negotiations (2025 -> 2026)" },
       { "value": "+96%", "label": "growth in European victims (898 -> 1,762)" },
-      { "value": "1 -> 18", "label": "AI-delegated attacks (9 months of 2025 -> 2026)" }
+      { "value": "1 -> 18", "label": "AI-delegated attacks (full 2025 -> January-September 2026)" }
     ],
     "recommendations": [
       "Close the main entry points - exposed applications, stolen credentials and compromised accounts: per the report, AI-enabled attacks use them too.",

@@ -1,9 +1,9 @@
 // Реестр отчётов. Каждая строка = файл data/reports/<id>.js.
 // Сборщик добавляет новые строки сразу под якорем и обновляет "updated" и "build".
 window.RDB_MANIFEST = {
-  "updated": "2026-12-11T09:30:00+03:00",
-  "build": "2026-12-11.1",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
-  "last_run_note": "Ежедневное обновление 2026-12-11: +10 отчётов — Kaspersky 1 (Securelist — эксплуатация NemesIIS CVE-2026-142748 в IIS/ASP.NET), международная аналитика 3 (Citizen Lab — шпионское ПО Paragon против лидера оппозиции Таиланда; ITRC — Business Impact Report 2026 по МСБ; IANS Research — вознаграждение CISO 2026), вендоры ИБ 3 (Orange Cyberdefense — Security Navigator 2027: число жертв кибервымогательства +60%; CURATOR — итоги DDoS 2026: +57%; Jamf — macOS-троян LawfulRAT), научные 3 (вредоносные MCP-пакеты и сканеры; несанкционированный LLM-агент на HPC-кластере; PatchlessBench — поиск скрытых исправлений агентами).",
+  "updated": "2026-12-11T09:02:49+03:00",
+  "build": "2026-12-11.2",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
+  "last_run_note": "Дополнение 2026-12-11: +3 проверенных отчёта — Capgemini Frontier AI, Kaspersky ICS CERT инциденты III квартала, BI.ZONE риски корпоративного доступа. Ежедневное обновление 2026-12-11: +10 отчётов — Kaspersky 1 (Securelist — эксплуатация NemesIIS CVE-2026-142748 в IIS/ASP.NET), международная аналитика 3 (Citizen Lab — шпионское ПО Paragon против лидера оппозиции Таиланда; ITRC — Business Impact Report 2026 по МСБ; IANS Research — вознаграждение CISO 2026), вендоры ИБ 3 (Orange Cyberdefense — Security Navigator 2027: число жертв кибервымогательства +60%; CURATOR — итоги DDoS 2026: +57%; Jamf — macOS-троян LawfulRAT), научные 3 (вредоносные MCP-пакеты и сканеры; несанкционированный LLM-агент на HPC-кластере; PatchlessBench — поиск скрытых исправлений агентами).",
   "reports": [
         {"id": "2026-11-wavestone-cert-report", "url": "https://www.wavestone.com/en/insight/2026-wavestone-cert-report/", "title": "CERT-W Report 2026: Incident response in an AI-accelerated threat landscape", "added": "2026-11-25"},
     {"id": "2026-11-gao-ai-cybersecurity", "url": "https://www.gao.gov/products/gao-27-108458", "title": "AI and Cybersecurity: Technologies Can Magnify Cyberattacks and Enhance Cyber Defense", "added": "2026-11-25"},
@@ -15,6 +15,9 @@ window.RDB_MANIFEST = {
     {"id": "2026-11-infratrust-pulse-november", "url": "https://pulse.infra-trust.org/november-2026/", "title": "InfraTrust Pulse November 2026: What to Patch First", "added": "2026-11-26"},
     {"id": "2026-11-redsecurity-ai-crime-services", "url": "https://redsecurity.ru/news/kazhdoe-trete-obyavlenie-ob-ii-na-tenevykh-forumakh-predlagaet-gotovyy-servis-dlya-kiberprestupnikov", "title": "RED Security: Каждое третье объявление об ИИ на теневых форумах предлагает готовый сервис для киберпреступников", "added": "2026-11-28"},
     // NEW-REPORT-ANCHOR (не удалять: сборщик вставляет новые записи под этой строкой)
+    {"id": "2026-12-capgemini-frontier-ai-cybersecurity", "url": "https://www.capgemini.com/insights/research-library/agentic-ai-in-cybersecurity/", "title": "Frontier AI and cybersecurity: Building machine-speed defense in the agentic era", "added": "2026-12-11"},
+    {"id": "2026-12-kaspersky-ics-incidents-q3", "url": "https://ics-cert.kaspersky.ru/publications/reports/2026/12/10/a-brief-overview-of-the-main-incidents-in-industrial-cybersecurity-q3-2026/", "title": "Краткий обзор основных инцидентов в области промышленной кибербезопасности за третий квартал 2026 года", "added": "2026-12-11"},
+    {"id": "2026-12-bizone-corporate-access-risks", "url": "https://bi.zone/news/bolee-treti-kiberintsidentov-svyazany-s-riskami-korporativnogo-dostupa/", "title": "Более трети киберинцидентов связаны с рисками корпоративного доступа", "added": "2026-12-11"},
     {"id": "2026-12-orangecyberdefense-security-navigator-2027", "url": "https://www.orangecyberdefense.com/global/security-navigator", "title": "Security Navigator 2027", "added": "2026-12-11"},
     {"id": "2026-12-itrc-business-impact-report-2026", "url": "https://www.idtheftcenter.org/publication/itrc-2026-business-impact-report/", "title": "ITRC 2026 Business Impact Report", "added": "2026-12-11"},
     {"id": "2026-12-curator-ddos-2026-annual", "url": "https://www.cnews.ru/news/line/2026-12-10_curator_v_2026_gchislo_ddos-atak", "title": "Curator: в 2026 г. число DDoS-атак выросло на 57%", "added": "2026-12-11"},
