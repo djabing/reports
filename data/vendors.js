@@ -151,5 +151,10 @@ window.RDB_VENDORS = {
   "isc2": {"name":"ISC2","domain":"isc2.org","color":"#006450","group":"intl"},
   "hackthebox": {"name":"Hack The Box","domain":"hackthebox.com","color":"#6A9500"},
   "ist": {"name":"Institute for Security and Technology","domain":"securityandtechnology.org","color":"#26475C","group":"intl"},
+  "jamf": {"name":"Jamf","domain":"jamf.com","color":"#4D5ED6"},
+  "citizenlab": {"name":"Citizen Lab","domain":"citizenlab.ca","color":"#B31B1B","group":"intl"},
+  "orangecyberdefense": {"name":"Orange Cyberdefense","domain":"orangecyberdefense.com","color":"#FF7900"},
+  "itrc": {"name":"Identity Theft Resource Center (ITRC)","domain":"idtheftcenter.org","color":"#00539B","group":"intl"},
+  "ians": {"name":"IANS Research","domain":"iansresearch.com","color":"#0B2D4F","group":"intl"},
   // NEW-VENDOR-ANCHOR (не удалять: сборщик вставляет новых вендоров над этой строкой)
 };

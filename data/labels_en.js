@@ -2,6 +2,8 @@
 // Ключ — метка как она записана в отчёте, значение — перевод. Метки без перевода показываются как есть.
 // Сборщик дописывает сюда переводы новых русских меток (см. COLLECTOR.md).
 window.RDB_LABELS_EN = {
+  "Букмекеры": "Betting operators",
+  "избыточные привилегии": "excessive privileges", "высокопроизводительные вычисления": "high-performance computing", "скрытые исправления": "silent fixes", "скрытый удалённый доступ": "hidden remote access", "криптокошельки": "crypto wallets", "подмена буфера обмена": "clipboard hijacking", "коммерческое шпионское ПО": "commercial spyware", "Таиланд": "Thailand",
   "исследования ИБ": "security research", "промышленная безопасность": "industrial security",
   "Армения": "Armenia", "Грузия": "Georgia", "Азербайджан": "Azerbaijan", "медицинские устройства": "medical devices", "киберобман": "cyber deception", "приоритизация уязвимостей": "vulnerability prioritisation", "автоматизированный редтиминг": "automated red teaming",
   "бэкдоры": "backdoors", "кейлоггер": "keylogger", "внедрение в процессы": "process injection", "повышение привилегий": "privilege escalation", "триаж алертов": "alert triage", "сжатие контекста": "context compaction", "агентные фреймворки атак": "agentic offensive frameworks", "PDF Viewer (вредоносное расширение)": "PDF Viewer (malicious extension)",
