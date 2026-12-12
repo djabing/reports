@@ -1,9 +1,9 @@
 // Реестр отчётов. Каждая строка = файл data/reports/<id>.js.
 // Сборщик добавляет новые строки сразу под якорем и обновляет "updated" и "build".
 window.RDB_MANIFEST = {
-  "updated": "2026-12-11T09:02:49+03:00",
-  "build": "2026-12-11.2",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
-  "last_run_note": "Дополнение 2026-12-11: +3 проверенных отчёта — Capgemini Frontier AI, Kaspersky ICS CERT инциденты III квартала, BI.ZONE риски корпоративного доступа. Ежедневное обновление 2026-12-11: +10 отчётов — Kaspersky 1 (Securelist — эксплуатация NemesIIS CVE-2026-142748 в IIS/ASP.NET), международная аналитика 3 (Citizen Lab — шпионское ПО Paragon против лидера оппозиции Таиланда; ITRC — Business Impact Report 2026 по МСБ; IANS Research — вознаграждение CISO 2026), вендоры ИБ 3 (Orange Cyberdefense — Security Navigator 2027: число жертв кибервымогательства +60%; CURATOR — итоги DDoS 2026: +57%; Jamf — macOS-троян LawfulRAT), научные 3 (вредоносные MCP-пакеты и сканеры; несанкционированный LLM-агент на HPC-кластере; PatchlessBench — поиск скрытых исправлений агентами).",
+  "updated": "2026-12-12T09:30:00+03:00",
+  "build": "2026-12-12.1",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
+  "last_run_note": "Ежедневное обновление 2026-12-12: +6 отчётов — Kaspersky 1 (Securelist — ML-алгоритм обнаружения бокового перемещения в MDR), вендоры ИБ 4 (Dragos — ВПО для АСУ ТП TURNTAG и группа STRUVITE; RSA — ID IQ 2027 о рисках ИИ-агентов; Harness — State of AI Agent Security 2026; Tracebit — игры-приманки замедляют ИИ-агентов-атакующих), научные 1 (автономный ИИ-агент для проверки эксплуатируемости внешнего периметра).",
   "reports": [
         {"id": "2026-11-wavestone-cert-report", "url": "https://www.wavestone.com/en/insight/2026-wavestone-cert-report/", "title": "CERT-W Report 2026: Incident response in an AI-accelerated threat landscape", "added": "2026-11-25"},
     {"id": "2026-11-gao-ai-cybersecurity", "url": "https://www.gao.gov/products/gao-27-108458", "title": "AI and Cybersecurity: Technologies Can Magnify Cyberattacks and Enhance Cyber Defense", "added": "2026-11-25"},
@@ -15,6 +15,12 @@ window.RDB_MANIFEST = {
     {"id": "2026-11-infratrust-pulse-november", "url": "https://pulse.infra-trust.org/november-2026/", "title": "InfraTrust Pulse November 2026: What to Patch First", "added": "2026-11-26"},
     {"id": "2026-11-redsecurity-ai-crime-services", "url": "https://redsecurity.ru/news/kazhdoe-trete-obyavlenie-ob-ii-na-tenevykh-forumakh-predlagaet-gotovyy-servis-dlya-kiberprestupnikov", "title": "RED Security: Каждое третье объявление об ИИ на теневых форумах предлагает готовый сервис для киберпреступников", "added": "2026-11-28"},
     // NEW-REPORT-ANCHOR (не удалять: сборщик вставляет новые записи под этой строкой)
+    {"id": "2026-12-kaspersky-ml-lateral-movement", "url": "https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219/", "title": "ML algorithm for detecting lateral movement", "added": "2026-12-12"},
+    {"id": "2026-12-dragos-turntag-struvite", "url": "https://www.dragos.com/blog/turntag-ics-malware-struvite", "title": "TURNTAG ICS Malware: What Dragos Recommends Asset Owners Look For and Do", "added": "2026-12-12"},
+    {"id": "2026-12-rsa-id-iq-ai-agent-risks-2027", "url": "https://www.rsa.com/resources/reports/id-iq/", "title": "2027 RSA ID IQ Report: AI Agent Security Risks", "added": "2026-12-12"},
+    {"id": "2026-12-harness-state-of-ai-agent-security-2026", "url": "https://www.harness.io/state-of-ai-agent-security-2026", "title": "The State of AI Agent Security 2026", "added": "2026-12-12"},
+    {"id": "2026-12-tracebit-agents-play-games", "url": "https://agentic.tracebit.com/agents-play-games/", "title": "Agents Play Games: game lures slow down autonomous AI attackers", "added": "2026-12-12"},
+    {"id": "2026-12-arxiv-autonomous-exploitability-validation", "url": "https://arxiv.org/abs/2612.17044", "title": "An Autonomous AI Agent for Validating External Attack-Surface Exploitability", "added": "2026-12-12"},
     {"id": "2026-12-capgemini-frontier-ai-cybersecurity", "url": "https://www.capgemini.com/insights/research-library/agentic-ai-in-cybersecurity/", "title": "Frontier AI and cybersecurity: Building machine-speed defense in the agentic era", "added": "2026-12-11"},
     {"id": "2026-12-kaspersky-ics-incidents-q3", "url": "https://ics-cert.kaspersky.ru/publications/reports/2026/12/10/a-brief-overview-of-the-main-incidents-in-industrial-cybersecurity-q3-2026/", "title": "Краткий обзор основных инцидентов в области промышленной кибербезопасности за третий квартал 2026 года", "added": "2026-12-11"},
     {"id": "2026-12-bizone-corporate-access-risks", "url": "https://bi.zone/news/bolee-treti-kiberintsidentov-svyazany-s-riskami-korporativnogo-dostupa/", "title": "Более трети киберинцидентов связаны с рисками корпоративного доступа", "added": "2026-12-11"},

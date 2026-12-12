@@ -157,5 +157,8 @@ window.RDB_VENDORS = {
   "itrc": {"name":"Identity Theft Resource Center (ITRC)","domain":"idtheftcenter.org","color":"#00539B","group":"intl"},
   "ians": {"name":"IANS Research","domain":"iansresearch.com","color":"#0B2D4F","group":"intl"},
   "capgemini": { "name": "Capgemini Research Institute", "domain": "capgemini.com", "color": "#0070AD", "group": "intl" },
+  "rsa": { "name": "RSA", "domain": "rsa.com", "color": "#CC3333" },
+  "harness": { "name": "Harness", "domain": "harness.io", "color": "#0278D5" },
+  "tracebit": { "name": "Tracebit", "domain": "tracebit.com", "color": "#E0475B" },
   // NEW-VENDOR-ANCHOR (не удалять: сборщик вставляет новых вендоров над этой строкой)
 };

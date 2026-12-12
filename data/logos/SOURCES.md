@@ -41,3 +41,5 @@
 - 2026-12-10: `isc2.png` — официальный SVG https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/logos/logo.svg?iar=0 ; холст 512×512. Для Hack The Box и IST качественный официальный знак из доступных материалов не получен (HTTP 403); используется предусмотренный интерфейсом резервный вариант, favicon не растягивалась.
 
 - Capgemini (2026-12-11): official vector brand mark, rendered proportionally on a 512×512 white canvas: https://www.capgemini.com/wp-content/themes/capgemini2025/resources/assets/images/capgemini-mobile-logo-blue.svg
+
+- 2026-12-12: `rsa.png` — официальный apple-touch-icon https://www.rsa.com/apple-touch-icon.png (180×180), размещён на холсте 512×512 с сохранением пропорций; `tracebit.png` — официальный значок 192×192 с tracebit.com (/assets/remote/…_tracebit-favicon.png), холст 512×512. Для Harness сайт из среды недоступен — используется резервный вариант интерфейса.

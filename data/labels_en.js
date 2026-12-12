@@ -93,4 +93,5 @@ window.RDB_LABELS_EN = {
   "агентные навыки": "agent skills",
   "пентест": "penetration testing", "бенчмарки": "benchmarks", "ловушки": "deception"
   ,"программы-вымогатели": "ransomware", "управление патчами": "patch management", "поиск уязвимостей": "vulnerability discovery", "бенчмарк": "benchmark"
+  ,"ВПО для АСУ ТП": "ICS malware", "доступные из интернета устройства": "internet-exposed devices", "управление доступом": "access management"
 };
