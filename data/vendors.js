@@ -160,5 +160,6 @@ window.RDB_VENDORS = {
   "rsa": { "name": "RSA", "domain": "rsa.com", "color": "#CC3333" },
   "harness": { "name": "Harness", "domain": "harness.io", "color": "#0278D5" },
   "tracebit": { "name": "Tracebit", "domain": "tracebit.com", "color": "#E0475B" },
+  "openai": { "name": "OpenAI", "domain": "openai.com", "color": "#111111" },
   // NEW-VENDOR-ANCHOR (не удалять: сборщик вставляет новых вендоров над этой строкой)
 };
