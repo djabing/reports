@@ -161,5 +161,10 @@ window.RDB_VENDORS = {
   "harness": { "name": "Harness", "domain": "harness.io", "color": "#0278D5" },
   "tracebit": { "name": "Tracebit", "domain": "tracebit.com", "color": "#E0475B" },
   "openai": { "name": "OpenAI", "domain": "openai.com", "color": "#111111" },
+  "intel": { "name": "Intel", "domain": "intel.com", "color": "#0068B5" },
+  "exabeam": { "name": "Exabeam", "domain": "exabeam.com", "color": "#00A651" },
+  "mixmode": { "name": "MixMode", "domain": "mixmode.ai", "color": "#2D6CDF" },
+  "backplanes": { "name": "Backplanes", "domain": "backplanes.ai", "color": "#4B4B9F" },
+  "hoxhunt": { "name": "Hoxhunt", "domain": "hoxhunt.com", "color": "#F05A28" },
   // NEW-VENDOR-ANCHOR (не удалять: сборщик вставляет новых вендоров над этой строкой)
 };
