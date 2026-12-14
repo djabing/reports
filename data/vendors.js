@@ -166,5 +166,11 @@ window.RDB_VENDORS = {
   "mixmode": { "name": "MixMode", "domain": "mixmode.ai", "color": "#2D6CDF" },
   "backplanes": { "name": "Backplanes", "domain": "backplanes.ai", "color": "#4B4B9F" },
   "hoxhunt": { "name": "Hoxhunt", "domain": "hoxhunt.com", "color": "#F05A28" },
+  "cctld": { "name": "Координационный центр доменов .RU/.РФ", "name_en": "Coordination Center for TLD .RU/.RF", "domain": "cctld.ru", "color": "#1E5AA8", "group": "ru" },
+  "volexity": { "name": "Volexity", "domain": "volexity.com", "color": "#1B3A5C" },
+  "cleafy": { "name": "Cleafy", "domain": "cleafy.com", "color": "#E4002B" },
+  "pointwild": { "name": "Point Wild", "domain": "pointwild.com", "color": "#E4572E" },
+  "threatdown": { "name": "ThreatDown", "domain": "threatdown.com", "color": "#0D3ECC" },
+  "comparitech": { "name": "Comparitech", "domain": "comparitech.com", "color": "#E2252E" },
   // NEW-VENDOR-ANCHOR (не удалять: сборщик вставляет новых вендоров над этой строкой)
 };
