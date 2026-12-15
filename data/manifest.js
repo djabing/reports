@@ -1,9 +1,9 @@
 // Реестр отчётов. Каждая строка = файл data/reports/<id>.js.
 // Сборщик добавляет новые строки сразу под якорем и обновляет "updated" и "build".
 window.RDB_MANIFEST = {
-  "updated": "2026-12-15T07:30:00+03:00",
-  "build": "2026-12-15.1",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
-  "last_run_note": "Ежедневное обновление 2026-12-15: +13 отчётов — Kaspersky 2 (GReAT — прогноз APT на 2027; Securelist — пентест внешнего слоя облака), вендоры ИБ 8 (Unit 42 — Booba Project; Guardio — SoftSeal в Microsoft 365; Lupovis — бэкдор /_sw_rpc через Vite; Socket — взлом zotero-mcp-server; Elastic — RCE в AWS HealthOmics MCP; F6 — фишинг от имени «Почты России» и кампания «Тайный гость» с SquidLoader; «Кросстех» — прогноз атак на ритейл), научные 3 (слабые nonce в 10 млрд подписей, NDSS 2027; регрессия безопасности при перепланировании агентов, ASIA CCS 2027; CallDiff — потеря вызовов инструментов до авторизации).",
+  "updated": "2026-12-15T08:41:23+03:00",
+  "build": "2026-12-15.2",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
+  "last_run_note": "Дополнение 2026-12-15: +1 — Accenture State of Cybersecurity 2026 от 14 декабря; полный PDF, методология и ограничения экономических сценариев проверены. Ежедневное обновление 2026-12-15: +13 отчётов — Kaspersky 2 (GReAT — прогноз APT на 2027; Securelist — пентест внешнего слоя облака), вендоры ИБ 8 (Unit 42 — Booba Project; Guardio — SoftSeal в Microsoft 365; Lupovis — бэкдор /_sw_rpc через Vite; Socket — взлом zotero-mcp-server; Elastic — RCE в AWS HealthOmics MCP; F6 — фишинг от имени «Почты России» и кампания «Тайный гость» с SquidLoader; «Кросстех» — прогноз атак на ритейл), научные 3 (слабые nonce в 10 млрд подписей, NDSS 2027; регрессия безопасности при перепланировании агентов, ASIA CCS 2027; CallDiff — потеря вызовов инструментов до авторизации).",
   "reports": [
         {"id": "2026-11-wavestone-cert-report", "url": "https://www.wavestone.com/en/insight/2026-wavestone-cert-report/", "title": "CERT-W Report 2026: Incident response in an AI-accelerated threat landscape", "added": "2026-11-25"},
     {"id": "2026-11-gao-ai-cybersecurity", "url": "https://www.gao.gov/products/gao-27-108458", "title": "AI and Cybersecurity: Technologies Can Magnify Cyberattacks and Enhance Cyber Defense", "added": "2026-11-25"},
@@ -15,6 +15,7 @@ window.RDB_MANIFEST = {
     {"id": "2026-11-infratrust-pulse-november", "url": "https://pulse.infra-trust.org/november-2026/", "title": "InfraTrust Pulse November 2026: What to Patch First", "added": "2026-11-26"},
     {"id": "2026-11-redsecurity-ai-crime-services", "url": "https://redsecurity.ru/news/kazhdoe-trete-obyavlenie-ob-ii-na-tenevykh-forumakh-predlagaet-gotovyy-servis-dlya-kiberprestupnikov", "title": "RED Security: Каждое третье объявление об ИИ на теневых форумах предлагает готовый сервис для киберпреступников", "added": "2026-11-28"},
     // NEW-REPORT-ANCHOR (не удалять: сборщик вставляет новые записи под этой строкой)
+    {"id": "2026-12-accenture-state-of-cybersecurity-2026", "url": "https://www.accenture.com/en/insights/security/state-cybersecurity-2026", "title": "Accenture State of Cybersecurity 2026: The new standard for cybersecurity — Six shifts to secure the next frontier of AI", "added": "2026-12-15"},
     {"id": "2026-12-kaspersky-great-apt-predictions-2027", "url": "https://www.kaspersky.com/about/press-releases/kaspersky-forecasts-faster-exploits-attacks-on-ai-infrastructure-and-anti-ai-malware-in-2027", "title": "Kaspersky forecasts faster exploits, attacks on AI infrastructure, and anti-AI malware in 2027", "added": "2026-12-15"},
     {"id": "2026-12-kaspersky-cloud-pentest-external-layer", "url": "https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/", "title": "Pentesting the cloud's External layer: OpenStack, AI, IDOR, and SSRF", "added": "2026-12-15"},
     {"id": "2026-12-unit42-booba-project-healthcare", "url": "https://unit42.paloaltonetworks.com/booba-project-extortion/", "title": "Booba Project: A New Extortion Group Targeting Healthcare", "added": "2026-12-15"},

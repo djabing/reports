@@ -176,5 +176,6 @@ window.RDB_VENDORS = {
   "lupovis": { "name": "Lupovis", "domain": "lupovis.io", "color": "#1F2A44" },
   "socket": { "name": "Socket", "domain": "socket.dev", "color": "#C640CD" },
   "crosstech": { "name": "Кросстех (ГардаТех)", "name_en": "Crosstech (GardaTech)", "domain": "ct-sg.ru", "color": "#0057A8" },
+  "accenture": { "name": "Accenture Research", "domain": "accenture.com", "color": "#A100FF", "group": "intl" },
   // NEW-VENDOR-ANCHOR (не удалять: сборщик вставляет новых вендоров над этой строкой)
 };
