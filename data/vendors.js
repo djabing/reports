@@ -172,5 +172,9 @@ window.RDB_VENDORS = {
   "pointwild": { "name": "Point Wild", "domain": "pointwild.com", "color": "#E4572E" },
   "threatdown": { "name": "ThreatDown", "domain": "threatdown.com", "color": "#0D3ECC" },
   "comparitech": { "name": "Comparitech", "domain": "comparitech.com", "color": "#E2252E" },
+  "guardio": { "name": "Guardio", "domain": "guard.io", "color": "#6C3CE1" },
+  "lupovis": { "name": "Lupovis", "domain": "lupovis.io", "color": "#1F2A44" },
+  "socket": { "name": "Socket", "domain": "socket.dev", "color": "#C640CD" },
+  "crosstech": { "name": "Кросстех (ГардаТех)", "name_en": "Crosstech (GardaTech)", "domain": "ct-sg.ru", "color": "#0057A8" },
   // NEW-VENDOR-ANCHOR (не удалять: сборщик вставляет новых вендоров над этой строкой)
 };
