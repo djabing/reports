@@ -1,9 +1,9 @@
 // Реестр отчётов. Каждая строка = файл data/reports/<id>.js.
 // Сборщик добавляет новые строки сразу под якорем и обновляет "updated" и "build".
 window.RDB_MANIFEST = {
-  "updated": "2026-12-16T07:55:00+03:00",
-  "build": "2026-12-16.1",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
-  "last_run_note": "Ежедневное обновление 2026-12-16: +14 отчётов — Kaspersky 2 (Securelist — Silver Fox/ValleyRAT в Беларуси; опрос о дефиците экспертизы по безопасности ИИ), вендоры ИБ 8 (Unit 42 — 16 расширений Open VSX с C2 в Ethereum; Bitdefender Threat Debrief за декабрь; Huntress — AiTM-кит Hostile Harbor, RaaS Aurora, приманка TerminalFix; Check Point — коллективные сбои ИИ-агентов; Cyolo — парадокс патчей в OT; Mark43 — киберугрозы служб общественной безопасности США), международная аналитика 1 (DHS OIG — CISA не протестировала средства CDM), научные 3 (LLM-червь Akvan; «гидра» дипфейк-моделей после чистки Civitai; бенчмарк автопентеста I2R-Bench).",
+  "updated": "2026-12-16T08:45:17+03:00",
+  "build": "2026-12-16.2",  // меняйте при любом изменении файлов — сбрасывает кэш браузера
+  "last_run_note": "Дополнение 2026-12-16: +1 — OpenAI Dynamic Weird Machine Programming; уточнены знаменатель 60% и смысл срока внесения в KEV в карточке Cyolo. Ежедневное обновление 2026-12-16: +14 отчётов — Kaspersky 2 (Securelist — Silver Fox/ValleyRAT в Беларуси; опрос о дефиците экспертизы по безопасности ИИ), вендоры ИБ 8 (Unit 42 — 16 расширений Open VSX с C2 в Ethereum; Bitdefender Threat Debrief за декабрь; Huntress — AiTM-кит Hostile Harbor, RaaS Aurora, приманка TerminalFix; Check Point — коллективные сбои ИИ-агентов; Cyolo — парадокс патчей в OT; Mark43 — киберугрозы служб общественной безопасности США), международная аналитика 1 (DHS OIG — CISA не протестировала средства CDM), научные 3 (LLM-червь Akvan; «гидра» дипфейк-моделей после чистки Civitai; бенчмарк автопентеста I2R-Bench).",
   "reports": [
         {"id": "2026-11-wavestone-cert-report", "url": "https://www.wavestone.com/en/insight/2026-wavestone-cert-report/", "title": "CERT-W Report 2026: Incident response in an AI-accelerated threat landscape", "added": "2026-11-25"},
     {"id": "2026-11-gao-ai-cybersecurity", "url": "https://www.gao.gov/products/gao-27-108458", "title": "AI and Cybersecurity: Technologies Can Magnify Cyberattacks and Enhance Cyber Defense", "added": "2026-11-25"},
@@ -15,6 +15,7 @@ window.RDB_MANIFEST = {
     {"id": "2026-11-infratrust-pulse-november", "url": "https://pulse.infra-trust.org/november-2026/", "title": "InfraTrust Pulse November 2026: What to Patch First", "added": "2026-11-26"},
     {"id": "2026-11-redsecurity-ai-crime-services", "url": "https://redsecurity.ru/news/kazhdoe-trete-obyavlenie-ob-ii-na-tenevykh-forumakh-predlagaet-gotovyy-servis-dlya-kiberprestupnikov", "title": "RED Security: Каждое третье объявление об ИИ на теневых форумах предлагает готовый сервис для киберпреступников", "added": "2026-11-28"},
     // NEW-REPORT-ANCHOR (не удалять: сборщик вставляет новые записи под этой строкой)
+    {"id": "2026-12-openai-dynamic-weird-machine-programming", "url": "https://openai.com/index/dynamic-weird-machine-programming/", "title": "Dynamic Weird Machine Programming", "added": "2026-12-16"},
     {"id": "2026-12-kaspersky-silver-fox-valleyrat-belarus", "url": "https://securelist.com/tr/valleyrat-targets-belarus/122281/", "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT", "added": "2026-12-16"},
     {"id": "2026-12-kaspersky-ai-security-skills-gap", "url": "https://www.kaspersky.com/about/press-releases/ai-security-is-the-primary-expertise-gap-today", "title": "AI security is the primary expertise gap today", "added": "2026-12-16"},
     {"id": "2026-12-unit42-open-vsx-solidity-ethereum-c2", "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/", "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2", "added": "2026-12-16"},
