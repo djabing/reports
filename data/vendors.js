@@ -177,5 +177,8 @@ window.RDB_VENDORS = {
   "socket": { "name": "Socket", "domain": "socket.dev", "color": "#C640CD" },
   "crosstech": { "name": "Кросстех (ГардаТех)", "name_en": "Crosstech (GardaTech)", "domain": "ct-sg.ru", "color": "#0057A8" },
   "accenture": { "name": "Accenture Research", "domain": "accenture.com", "color": "#A100FF", "group": "intl" },
+  "cyolo": { "name": "Cyolo", "domain": "cyolo.io", "color": "#5B2BE0" },
+  "mark43": { "name": "Mark43", "domain": "mark43.com", "color": "#0B3D91" },
+  "dhs-oig": { "name": "DHS OIG", "domain": "oig.dhs.gov", "color": "#005288", "group": "intl" },
   // NEW-VENDOR-ANCHOR (не удалять: сборщик вставляет новых вендоров над этой строкой)
 };
