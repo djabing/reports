@@ -49,3 +49,5 @@
 - Accenture (2026-12-15): official inline vector greater-than mark from https://www.accenture.com/en/insights/security/state-cybersecurity-2026 rendered proportionally on a 512×512 white canvas.
 
 - 2026-12-16: `cyolo.png`, `mark43.png`, `dhs-oig.png` — сайты cyolo.io и oig.dhs.gov из среды недоступны, официальных SVG/apple-touch-icon получить не удалось; использован запасной favicon-сервис Google (128×128), масштабирован до 512×512 с сохранением пропорций. Заменить на официальные знаки при следующем запуске, если сайты станут доступны.
+
+- 2026-12-17: `google-deepmind.png` — официальный SVG https://storage.googleapis.com/gdm-deepmind-com-prod-public/icons/google_deepmind_48dp.svg (вектор, указан на https://deepmind.google/); отрисован на белом холсте 512×512 с сохранением пропорций.

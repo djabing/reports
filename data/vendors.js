@@ -183,5 +183,6 @@ window.RDB_VENDORS = {
   "spglobal": {"name": "S&P Global Ratings", "domain": "spglobal.com", "color": "#D6002A", "group": "intl"},
   "ukgov": {"name": "Правительство Великобритании", "name_en": "UK Government", "domain": "gov.uk", "color": "#1D70B8", "group": "intl"},
   "boe": {"name": "Банк Англии", "name_en": "Bank of England", "domain": "bankofengland.co.uk", "color": "#8B1E3F", "group": "intl"},
+  "google-deepmind": { "name": "Google DeepMind", "domain": "deepmind.google", "color": "#4285F4" },
   // NEW-VENDOR-ANCHOR (не удалять: сборщик вставляет новых вендоров над этой строкой)
 };
