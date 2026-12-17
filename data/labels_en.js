@@ -98,4 +98,5 @@ window.RDB_LABELS_EN = {
   "пентест": "penetration testing", "бенчмарки": "benchmarks", "ловушки": "deception"
   ,"программы-вымогатели": "ransomware", "управление патчами": "patch management", "поиск уязвимостей": "vulnerability discovery", "бенчмарк": "benchmark"
   ,"ВПО для АСУ ТП": "ICS malware", "доступные из интернета устройства": "internet-exposed devices", "управление доступом": "access management"
+  ,"сегментация сети": "network segmentation", "песочницы": "sandboxes", "игры": "games", "воспроизводимые сборки": "reproducible builds", "концентрация поставщиков": "vendor concentration", "центры обработки данных": "data centres", "национальная стратегия": "national strategy", "запрет выплат выкупа": "ransom payment ban", "КИИ": "Critical infrastructure", "операционная устойчивость": "operational resilience", "стресс-тестирование": "stress testing", "цепочка поставок ИИ": "AI supply chain", "вредоносные модели": "malicious models", "десериализация": "deserialization", "обратный шелл": "reverse shell", "пиратский контент": "pirated content", "массовая эксплуатация": "mass exploitation", "деструктивные атаки": "destructive attacks"
 };

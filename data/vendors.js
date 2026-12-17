@@ -180,5 +180,8 @@ window.RDB_VENDORS = {
   "cyolo": { "name": "Cyolo", "domain": "cyolo.io", "color": "#5B2BE0" },
   "mark43": { "name": "Mark43", "domain": "mark43.com", "color": "#0B3D91" },
   "dhs-oig": { "name": "DHS OIG", "domain": "oig.dhs.gov", "color": "#005288", "group": "intl" },
+  "spglobal": {"name": "S&P Global Ratings", "domain": "spglobal.com", "color": "#D6002A", "group": "intl"},
+  "ukgov": {"name": "Правительство Великобритании", "name_en": "UK Government", "domain": "gov.uk", "color": "#1D70B8", "group": "intl"},
+  "boe": {"name": "Банк Англии", "name_en": "Bank of England", "domain": "bankofengland.co.uk", "color": "#8B1E3F", "group": "intl"},
   // NEW-VENDOR-ANCHOR (не удалять: сборщик вставляет новых вендоров над этой строкой)
 };
