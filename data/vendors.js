@@ -184,5 +184,7 @@ window.RDB_VENDORS = {
   "ukgov": {"name": "Правительство Великобритании", "name_en": "UK Government", "domain": "gov.uk", "color": "#1D70B8", "group": "intl"},
   "boe": {"name": "Банк Англии", "name_en": "Bank of England", "domain": "bankofengland.co.uk", "color": "#8B1E3F", "group": "intl"},
   "google-deepmind": { "name": "Google DeepMind", "domain": "deepmind.google", "color": "#4285F4" },
+  "boozallen":   { "name": "Booz Allen Hamilton", "domain": "boozallen.com", "color": "#00263E", "group": "intl" },
+  "stormwall":   { "name": "StormWall", "domain": "stormwall.pro", "color": "#1E5BD8" },
   // NEW-VENDOR-ANCHOR (не удалять: сборщик вставляет новых вендоров над этой строкой)
 };
