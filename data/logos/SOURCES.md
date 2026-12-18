@@ -51,3 +51,5 @@
 - 2026-12-16: `cyolo.png`, `mark43.png`, `dhs-oig.png` — сайты cyolo.io и oig.dhs.gov из среды недоступны, официальных SVG/apple-touch-icon получить не удалось; использован запасной favicon-сервис Google (128×128), масштабирован до 512×512 с сохранением пропорций. Заменить на официальные знаки при следующем запуске, если сайты станут доступны.
 
 - 2026-12-17: `google-deepmind.png` — официальный SVG https://storage.googleapis.com/gdm-deepmind-com-prod-public/icons/google_deepmind_48dp.svg (вектор, указан на https://deepmind.google/); отрисован на белом холсте 512×512 с сохранением пропорций.
+
+- 2026-12-18: `keeper.png` — круглый знак из официального SVG https://www.keepersecurity.com/assets/branding/keeper-logo-light.svg (ссылка в CSS навигации официального блога); область viewBox 0 0 30 30 отрисована на белом холсте 512×512 без изменения векторных контуров.
