@@ -187,5 +187,14 @@ window.RDB_VENDORS = {
   "boozallen":   { "name": "Booz Allen Hamilton", "domain": "boozallen.com", "color": "#00263E", "group": "intl" },
   "stormwall":   { "name": "StormWall", "domain": "stormwall.pro", "color": "#1E5BD8" },
   "keeper": { "name": "Keeper Security", "domain": "keepersecurity.com", "color": "#E5B900" },
+  "antimalware": { "name": "Anti-Malware.ru", "domain": "anti-malware.ru", "color": "#D7261E", "group": "ru" },
+  "tenderpro": { "name": "ТендерПро", "name_en": "TenderPro", "domain": "tender.pro", "color": "#1F5FA8", "group": "ru" },
+  "ast": { "name": "Страховые брокеры «АСТ»", "name_en": "AST Insurance Brokers", "domain": "ast-broker.ru", "color": "#0B4F8A", "group": "ru" },
+  "cta": { "name": "Cyber Threat Alliance", "domain": "cyberthreatalliance.org", "color": "#1B4F72", "group": "intl" },
+  "gis": { "name": "Газинформсервис", "name_en": "Gazinformservice", "domain": "gaz-is.ru", "color": "#0055A5" },
+  "ddosguard": { "name": "DDoS-Guard", "domain": "ddos-guard.ru", "color": "#2B6CB0" },
+  "informzashchita": { "name": "Информзащита", "name_en": "Informzashchita", "domain": "infosec.ru", "color": "#C8102E" },
+  "fastly": { "name": "Fastly", "domain": "fastly.com", "color": "#FF282D" },
+  "bloom": { "name": "Bloom", "domain": "bloom.security", "color": "#7C3AED" },
   // NEW-VENDOR-ANCHOR (не удалять: сборщик вставляет новых вендоров над этой строкой)
 };

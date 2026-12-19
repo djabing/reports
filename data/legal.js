@@ -4,7 +4,7 @@
 // или упоминанием новой организации сборщик обязан проверить её текущий статус и при необходимости дополнить этот файл.
 // Это не юридическая консультация: спорные случаи согласуются с юристом.
 window.RDB_LEGAL = {
-  checked: "2026-12-16",
+  checked: "2026-12-19",
 
   // Источники, материалы которых НЕ публикуются на портале (нежелательные, экстремистские, террористические организации).
   // Совпадение проверяется по vendor-id и по домену ссылки отчёта.
@@ -27,7 +27,9 @@ window.RDB_LEGAL = {
 
   // СМИ и ресурсы, на которые портал не ссылается как на источник (иноагенты, нежелательные, заблокированные).
   // Для пересказа используем первоисточник или другие издания.
-  avoid_media: ["meduza.io", "zona.media", "currenttime.tv", "svoboda.org", "novayagazeta.eu", "theins.ru", "bellingcat.com"],
+  avoid_media: ["meduza.io", "zona.media", "currenttime.tv", "svoboda.org", "novayagazeta.eu", "theins.ru", "bellingcat.com",
+    // The Record — издание Recorded Future News (Recorded Future — нежелательная организация); добавлено 19.12.2026
+    "therecord.media"],
 
   // Упоминания, которые требуют пометки. pattern — регулярное выражение (без учёта регистра), note — текст сноски, note_en — он же для английского интерфейса.
   marked_mentions: [
@@ -39,6 +41,9 @@ window.RDB_LEGAL = {
       note_en: "Recorded Future's activities are designated undesirable in Russia." },
     { pattern: "\\b(Stanford|UC Berkeley|University of California,? Berkeley|Tufts|Yale University)\\b|Стэнфорд|Беркли|Тафтс|Йельск",
       note: "Организация (Стэнфордский университет, Калифорнийский университет в Беркли, Университет Тафтса, Йельский университет) внесена в реестр нежелательных организаций в РФ.",
-      note_en: "The organisation (Stanford University, UC Berkeley, Tufts University, Yale University) is on Russia's register of undesirable organisations." }
+      note_en: "The organisation (Stanford University, UC Berkeley, Tufts University, Yale University) is on Russia's register of undesirable organisations." },
+    { pattern: "Киберпартизан|Cyber Partisans|Silent Crow",
+      note: "«Киберпартизаны BY» и Silent Crow признаны в РФ экстремистскими организациями, их деятельность запрещена (решение Верховного суда РФ от 21.07.2026).",
+      note_en: "Cyber Partisans BY and Silent Crow are designated extremist organisations and banned in Russia (Supreme Court ruling of 21 July 2026)." }
   ]
 };
